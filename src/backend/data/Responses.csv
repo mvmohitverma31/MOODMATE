@@ -1,0 +1,401 @@
+Timestamp,Your NAME,Age group,  Occupation  ,"  When I feel stressed, I prefer to:  ",I often feel emotionally low without a clear reason. ,Small inconveniences or delays often make me irritated or angry.  ,Small problems easily frustrate or anger me.,I tend to hold onto negative thoughts for a long time. ,I feel mentally exhausted even when I haven’t done much. ,I struggle to control my anger or irritation. ,I feel disconnected from people around me. ,I lose motivation when things don’t go as planned. ,I overthink past situations frequently. ,I avoid confronting problems and prefer ignoring them. ,I feel overwhelmed by responsibilities.,  I usually stay calm during stressful situations.  ,  I can identify what affects my mood.  ,  I handle challenges in a logical way.  ,My daily routine often feels repetitive or monotonous. ,I sometimes go through my day on “autopilot” without much engagement. ,  I adapt easily to changes.  ,I sometimes go through my day on “autopilot” without much engagement. ,  I manage my time effectively.  ,  I recognize patterns in my behavior.  ,  I take responsibility for my emotional reactions.  ,  I generally feel positive about my life.  ,  I feel motivated to improve myself.  ,  I recover quickly after setbacks.  ,  I enjoy interacting with others.  ,  I feel confident in handling difficulties.  ,  I feel satisfied with my personal growth.  ,  I look forward to future goals.  ,  I actively work on building good habits.  ,  I feel emotionally balanced.  ,  I believe I can change negative patterns in my life.  
+2/8/2026 3:32:11,Namandeep singh ,18-20,student,Talk to someone,5,3,3,3,3,3,2,4,1,3,3,1,2,4,2,2,2,2,2,2,3,2,3,2,2,2,2,2,2,2,2
+2/8/2026 3:32:45,Saras Lamba,18-20,student,Talk to someone,5,1,3,5,4,1,3,3,5,2,4,2,5,3,3,3,4,1,4,5,3,2,4,1,4,1,2,5,3,2,5
+2/8/2026 3:37:01,Rhythm Priya,18-20,student,keep things to myself,4,3,2,1,3,1,2,3,5,4,4,3,4,3,2,2,4,2,4,4,4,4,4,2,3,4,4,4,4,3,4
+2/8/2026 3:47:29,Shivangi Srivastava,21-25,student,"Distract myself (music, phone, gaming, etc.)",4,4,4,5,3,2,3,2,5,5,1,5,5,5,3,4,5,4,3,5,3,1,4,4,3,5,1,4,3,1,3
+2/8/2026 4:27:26,Mohit Verma ,18-20,student,Sleep / avoid the situation,4,4,4,5,4,4,3,4,5,5,4,3,2,3,3,4,3,4,2,3,4,4,4,2,5,4,2,5,3,3,4
+2/8/2026 8:58:08,Jiya Tandon ,18-20,student,keep things to myself,2,4,1,5,4,3,5,3,3,1,1,5,4,3,5,1,4,1,2,5,5,3,4,2,3,3,4,5,5,2,5
+2/8/2026 9:45:45,Taiba Shams ,21-25,student,Talk to someone,3,2,2,4,2,3,3,2,2,2,4,4,4,4,2,2,4,2,3,4,4,4,4,4,5,4,3,3,3,4,4
+2/8/2026 9:56:21,Siddharth Chandra,18-20,student,Talk to someone,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+2/8/2026 10:38:32,Sreelekha ,21-25,student,"Distract myself (music, phone, gaming, etc.)",4,5,5,4,5,2,2,5,5,5,1,5,1,3,5,5,2,5,1,3,3,2,3,3,2,2,4,5,3,2,4
+2/8/2026 11:36:11,Garvit Garg,18-20,student,Talk to someone,1,5,4,5,5,3,4,5,5,3,1,3,4,3,5,4,1,4,3,3,1,5,5,2,5,3,3,4,3,4,3
+2/8/2026 12:41:48,Paritosh Sharma ,21-25,student,"Distract myself (music, phone, gaming, etc.)",4,5,4,5,4,3,4,4,5,3,4,3,3,3,4,2,3,2,3,3,3,3,4,3,4,3,1,4,3,3,3
+2/8/2026 12:47:56,Gourish Girish Pillai,21-25,student,"Distract myself (music, phone, gaming, etc.)",3,1,1,3,3,2,4,3,4,3,2,3,3,2,3,3,4,3,4,4,4,4,4,4,5,5,5,5,5,3,3
+2/8/2026 13:31:57,Varun Nevatia,18-20,student,Talk to someone,2,3,2,4,1,1,3,2,5,3,2,3,4,4,4,3,4,3,4,4,4,4,4,3,5,4,4,4,4,3,4
+2/8/2026 14:06:49,Md Tabish,21-25,student,"Distract myself (music, phone, gaming, etc.)",2,2,3,3,1,3,2,3,3,4,3,3,4,3,2,2,2,3,2,4,2,4,4,3,4,4,3,4,4,4,4
+2/8/2026 15:01:17,Xyz,21-25,student,I’m not sure,1,2,2,1,1,2,1,2,4,5,1,4,5,3,5,5,4,5,1,1,5,1,1,3,5,4,1,4,1,1,3
+2/8/2026 15:37:23,Harshita kapoor ,21-25,others,"Distract myself (music, phone, gaming, etc.)",5,3,2,4,3,1,3,5,1,4,4,3,4,5,3,5,3,5,3,5,5,4,4,4,5,4,4,5,5,5,5
+2/8/2026 16:31:26,Ak,21-25,Working Professional,keep things to myself,2,5,5,1,1,3,1,1,2,4,1,3,5,4,5,4,4,4,4,3,4,5,5,3,5,5,4,5,3,5,5
+2/8/2026 18:18:59,Prajakta ,18-20,student,Talk to someone,2,3,3,1,4,1,3,2,4,1,3,4,5,4,2,1,4,1,3,5,5,4,5,4,3,4,5,5,5,4,5
+2/8/2026 20:39:48,Shrvan,21-25,student,"Distract myself (music, phone, gaming, etc.)",2,1,2,1,2,3,2,3,1,2,1,4,4,5,3,3,5,3,5,5,5,5,4,5,5,5,4,5,5,4,3
+2/8/2026 21:47:03,Krishna,25 above,Working Professional,keep things to myself,2,2,1,1,1,1,1,1,2,4,1,5,5,5,5,5,5,5,5,5,5,5,5,5,3,5,5,5,4,5,5
+2/9/2026 17:59:52,Rohan Kapoor,21-25,student,"Distract myself (music, phone, gaming, etc.)",3,3,4,3,5,3,4,2,4,4,2,3,4,1,2,3,4,3,5,5,2,4,2,4,5,4,4,3,3,4,4
+2/9/2026 18:01:47,Prajjwal sharma ,21-25,student,"Distract myself (music, phone, gaming, etc.)",2,3,1,1,1,1,2,1,1,1,2,4,4,5,1,3,5,3,3,3,5,5,5,5,4,4,3,5,4,5,5
+2/9/2026 18:07:57,Rishika jain,18-20,student,Talk to someone,1,3,2,1,1,1,1,3,4,1,2,4,5,3,3,3,4,3,3,4,4,5,5,4,5,5,4,5,3,4,4
+2/9/2026 18:17:18,Garv Prajapati ,18-20,student,"Distract myself (music, phone, gaming, etc.)",1,3,2,1,2,5,1,1,1,2,3,2,2,4,2,3,3,3,5,3,3,3,4,2,4,5,4,4,5,3,3
+2/9/2026 18:25:05,Sumit singh,18-20,student,Sleep / avoid the situation,3,1,1,3,4,2,3,4,3,2,3,3,4,2,4,3,3,2,4,4,4,5,4,4,4,4,4,4,4,4,4
+2/9/2026 18:34:26,Lakshika,18-20,student,"Distract myself (music, phone, gaming, etc.)",3,1,2,1,2,1,1,3,3,3,3,3,4,3,3,4,4,4,3,5,5,5,5,4,5,2,3,5,5,4,5
+2/9/2026 18:57:32,Divyanshi maal ,18-20,student,Talk to someone,2,2,1,1,1,2,2,2,2,2,2,4,4,3,4,3,4,3,2,4,4,5,3,4,4,4,5,5,1,4,5
+2/9/2026 19:12:46,Yashika Jangid ,18-20,student,"Distract myself (music, phone, gaming, etc.)",3,4,2,2,1,1,2,5,1,4,3,1,2,1,3,4,5,4,3,3,5,5,4,2,5,2,5,4,4,3,4
+2/9/2026 20:20:53,Insha,18-20,Working Professional,keep things to myself,3,1,1,5,4,4,2,1,4,1,1,1,4,4,4,4,3,4,1,3,4,3,2,1,3,3,1,1,4,1,4
+2/9/2026 20:31:10,Anushka ,21-25,student,Sleep / avoid the situation,3,3,3,3,2,3,3,3,4,1,3,2,5,2,3,3,3,3,4,3,3,3,3,3,3,3,3,3,3,3,3
+2/9/2026 21:13:06,HARSIMRAN KAUR,18-20,student,keep things to myself,3,3,4,5,4,5,3,3,4,3,3,3,4,2,4,3,4,3,3,4,3,3,3,4,4,5,4,4,3,3,4
+2/9/2026 23:14:20,mannat arya,18-20,student,"Distract myself (music, phone, gaming, etc.)",2,2,3,3,5,3,2,3,3,3,2,3,3,4,1,3,3,3,4,4,4,5,3,4,5,4,4,5,3,3,5
+2/9/2026 23:42:07,Geetansh Pasrija,21-25,student,keep things to myself,1,3,2,2,1,1,3,1,3,2,4,3,3,5,5,1,4,1,4,4,5,5,5,4,3,4,3,5,4,3,5
+2/9/2026 23:48:14,Fufu,21-25,student,"Distract myself (music, phone, gaming, etc.)",2,4,3,5,3,3,2,3,3,2,2,5,5,5,3,4,3,4,5,3,4,5,2,2,3,4,2,3,4,5,2
+2/9/2026 23:54:09,Mitansh Wagde,21-25,student,keep things to myself,2,2,2,2,3,1,1,3,3,3,3,4,4,4,4,3,4,2,2,4,5,5,4,4,5,4,5,3,3,5,4
+2/10/2026 1:09:53,Smmayan Gupta,21-25,student,Talk to someone,5,5,5,5,5,5,5,5,3,2,5,3,4,3,3,1,4,1,1,4,5,2,5,2,5,4,1,4,2,1,1
+2/10/2026 2:39:03,Aditya ,21-25,student,"Distract myself (music, phone, gaming, etc.)",1,3,1,1,1,1,2,3,1,4,2,5,4,5,5,2,4,2,3,5,4,5,5,4,3,4,3,5,5,5,5
+2/10/2026 9:44:35,Gkgkf,21-25,student,"Distract myself (music, phone, gaming, etc.)",3,3,3,3,2,3,2,4,3,1,3,3,4,4,3,3,4,3,3,4,4,4,4,4,4,3,3,5,5,4,5
+2/10/2026 10:18:35,Armaan Setia,21-25,student,"Distract myself (music, phone, gaming, etc.)",5,5,5,4,3,4,5,5,5,5,4,2,2,2,2,3,2,3,2,2,3,3,5,4,5,4,5,5,3,4,3
+2/10/2026 12:19:42,Arya Akhilesh ,18-20,student,Talk to someone,2,2,2,5,4,4,1,4,4,3,5,5,3,4,4,3,5,3,2,5,5,3,5,5,5,4,1,1,1,5,5
+2/10/2026 20:36:14,Pragati prajapati,21-25,student,I’m not sure,5,4,2,3,5,4,1,4,3,2,2,3,1,4,5,4,2,4,2,1,5,3,4,3,3,3,1,3,1,1,4
+2/11/2026 19:28:27,Gopal ,25 above,Working Professional,keep things to myself,1,1,1,2,1,4,1,1,1,5,2,4,5,3,3,3,4,3,4,3,1,3,4,4,4,4,3,3,3,4,4
+2/11/2026 20:40:58,tanishq Bhati,Below 18,student,Talk to someone,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+2/12/2026 1:08:38,Hiya,21-25,student,keep things to myself,3,4,3,3,3,2,3,3,3,2,3,3,3,4,2,4,3,2,1,2,2,3,3,3,3,3,2,3,3,2,2
+2/12/2026 9:46:16,Coral ,21-25,student,keep things to myself,4,5,5,5,3,5,4,4,3,2,3,1,1,3,2,3,2,2,1,4,2,4,4,2,2,3,3,4,4,2,3
+2/12/2026 10:45:28,Shantanu,21-25,student,Talk to someone,3,5,2,3,1,4,3,4,5,4,3,3,4,4,4,4,3,4,3,3,3,4,4,3,5,5,5,5,4,4,4
+2/12/2026 10:54:58,Anshul Tuwani ,18-20,student,"Distract myself (music, phone, gaming, etc.)",3,3,1,2,3,1,4,2,2,3,2,3,2,4,2,4,4,5,2,3,4,2,4,3,4,4,3,3,4,3,3
+2/12/2026 12:19:56,Diva,21-25,student,Talk to someone,3,4,4,5,5,4,4,3,5,2,4,3,4,1,3,3,4,3,2,5,1,3,4,2,4,3,4,4,3,3,5
+2/12/2026 20:46:02,Urvashi,18-20,student,Talk to someone,3,4,4,4,4,5,3,4,3,2,3,2,3,4,3,4,1,3,3,4,5,3,3,2,3,2,3,3,4,3,4
+2/12/2026 22:50:35,Rehman dhaket ,21-25,student,Sleep / avoid the situation,4,3,3,3,4,3,4,4,4,4,4,4,2,3,3,3,3,4,5,1,5,1,5,1,1,5,5,1,5,1,2
+2/13/2026 12:33:45,Ravi,18-20,others,keep things to myself,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+3/25/2026 1:42:20,Arnav Gupta,18-20,student,keep things to myself,3,3,5,4,3,4,4,3,5,4,4,2,5,5,3,5,2,5,1,4,5,3,4,3,5,2,4,3,4,3,3
+3/25/2026 1:44:12,Tharun,18-20,student,keep things to myself,3,3,3,3,4,3,2,3,1,4,2,2,2,3,4,2,3,4,3,4,4,3,3,4,4,3,4,4,3,3,4
+3/25/2026 12:05:35,Tabish Ansari,21-25,student,Talk to someone,2,3,3,3,2,2,3,3,2,3,3,2,1,4,5,1,1,4,2,4,2,2,2,2,3,2,1,5,5,5,5
+3/25/2026 12:25:20,Siya,18-20,student,"Distract myself (music, phone, gaming, etc.)",2,2,1,1,2,3,3,4,5,3,3,3,3,2,3,2,4,2,2,2,2,2,2,2,2,2,2,2,2,1,3
+4/6/2026 22:29:20,D,18-20,student,keep things to myself,4,5,5,3,4,5,3,2,4,5,3,1,4,1,2,4,4,4,3,5,5,3,4,1,5,4,3,5,3,2,3
+4/6/2026 22:49:43,my name,18-20,student,keep things to myself,2,3,4,2,4,2,5,1,4,2,5,1,2,2,5,2,3,3,1,5,4,1,5,2,3,4,1,2,5,2,4
+4/6/2026 22:59:56,Aman,18-20,student,keep things to myself,2,2,3,3,2,2,4,3,2,2,3,3,4,3,4,4,3,3,4,5,5,5,5,4,4,3,4,4,4,3,3
+4/6/2026 22:59:59,Priya,Below 18,Working Professional,I’m not sure,2,2,4,3,2,3,2,3,1,1,4,2,3,5,4,4,5,4,4,5,4,5,4,4,3,3,5,3,4,4,3
+4/6/2026 23:00:02,Arjun,25 above,student,I’m not sure,4,2,3,3,3,2,4,3,1,1,3,1,3,4,5,4,5,4,4,5,4,4,3,5,4,4,4,4,4,3,4
+4/6/2026 23:00:06,Priya,25 above,others,"Distract myself (music, phone, gaming, etc.)",4,1,1,4,3,2,3,4,3,1,2,3,4,3,4,4,4,4,4,3,3,4,4,4,4,3,4,5,5,4,5
+4/6/2026 23:00:09,Sneha,21-25,student,"Distract myself (music, phone, gaming, etc.)",4,1,1,1,4,2,3,3,2,4,2,3,5,3,5,5,5,4,5,5,5,5,3,3,5,4,4,4,4,3,4
+4/6/2026 23:00:13,Aman,18-20,Working Professional,keep things to myself,3,2,2,2,2,4,3,4,4,1,1,4,4,3,4,5,4,3,5,4,5,5,4,4,4,4,4,3,4,5,4
+4/6/2026 23:00:15,Sneha,18-20,others,Talk to someone,2,1,3,3,2,1,2,2,3,2,3,2,3,5,5,4,4,5,5,4,5,4,4,4,4,5,4,5,5,4,4
+4/6/2026 23:00:18,Arjun,21-25,student,Talk to someone,2,3,3,3,1,4,2,3,4,2,4,1,4,4,4,4,4,4,5,4,4,4,4,4,4,5,5,4,5,3,4
+4/6/2026 23:00:20,Neha,21-25,Working Professional,I’m not sure,4,2,1,2,3,2,2,3,3,2,2,3,3,4,5,3,3,3,4,5,5,4,3,4,4,5,4,5,3,3,4
+4/6/2026 23:00:23,Sneha,18-20,others,Sleep / avoid the situation,2,4,3,1,3,4,1,2,2,3,1,1,5,5,4,5,5,4,5,5,5,4,4,4,5,5,4,3,4,5,5
+4/6/2026 23:00:25,Rahul,Below 18,student,keep things to myself,4,3,2,1,1,3,2,2,2,4,4,3,5,4,4,3,4,3,4,5,4,4,3,5,3,3,5,4,5,4,3
+4/6/2026 23:00:28,Arjun,21-25,Working Professional,I’m not sure,1,3,3,4,3,2,2,2,4,4,4,2,4,3,5,3,5,4,3,4,4,4,5,3,4,4,4,3,3,4,4
+4/6/2026 23:00:31,Priya,18-20,student,Sleep / avoid the situation,1,2,2,2,1,3,2,1,4,3,2,4,4,5,4,4,4,4,5,4,4,3,4,3,4,5,5,3,4,5,4
+4/6/2026 23:00:33,Aman,Below 18,others,"Distract myself (music, phone, gaming, etc.)",2,2,3,4,2,2,3,2,2,3,4,3,3,4,4,4,4,4,4,3,3,4,4,4,5,5,4,4,4,4,3
+4/6/2026 23:00:36,Neha,Below 18,student,Sleep / avoid the situation,2,4,2,3,1,4,2,3,3,2,1,1,4,4,4,4,5,4,4,4,3,4,5,4,3,4,5,4,5,4,4
+4/6/2026 23:00:39,Aman,25 above,student,Sleep / avoid the situation,2,3,1,3,1,2,1,2,3,1,2,3,4,4,4,3,3,4,3,3,5,3,4,4,4,4,4,5,4,4,4
+4/6/2026 23:00:41,Sneha,18-20,others,Sleep / avoid the situation,1,1,1,2,3,4,3,1,2,3,4,2,3,3,5,3,5,4,4,5,4,4,3,3,3,4,5,5,3,3,4
+4/6/2026 23:00:45,Aman,18-20,Working Professional,I’m not sure,4,1,2,3,1,1,4,2,3,2,1,3,3,5,3,5,5,5,5,4,4,4,4,3,5,5,3,4,4,5,4
+4/6/2026 23:00:48,Sneha,18-20,student,Talk to someone,3,1,3,2,3,3,3,1,4,3,2,2,5,4,4,4,3,3,5,5,3,3,4,5,4,4,5,3,5,4,4
+4/6/2026 23:00:51,Sneha,Below 18,Working Professional,"Distract myself (music, phone, gaming, etc.)",4,2,4,1,2,2,3,4,2,2,4,2,4,3,5,5,5,5,4,5,5,4,5,4,3,3,5,3,3,4,4
+4/6/2026 23:00:54,Aman,21-25,student,Sleep / avoid the situation,4,3,4,2,3,4,2,1,2,3,4,3,3,4,3,3,4,4,4,4,5,4,4,5,4,4,3,5,5,4,4
+4/6/2026 23:00:56,Rahul,Below 18,Working Professional,I’m not sure,1,4,3,1,3,2,2,1,3,3,2,1,4,4,5,4,3,3,3,3,3,4,4,3,5,4,4,4,4,4,3
+4/6/2026 23:00:59,Arjun,25 above,others,"Distract myself (music, phone, gaming, etc.)",3,3,4,4,3,2,3,2,2,3,1,3,4,4,3,4,3,5,4,3,4,4,4,5,4,5,4,4,5,4,3
+4/6/2026 23:01:02,Arjun,25 above,others,Sleep / avoid the situation,4,1,4,1,1,2,2,2,2,1,1,1,4,3,4,4,4,5,5,4,4,4,4,5,4,4,4,3,4,4,5
+4/6/2026 23:01:05,Arjun,Below 18,student,Sleep / avoid the situation,1,3,2,2,3,1,3,3,4,2,3,2,4,4,5,5,4,4,3,4,4,4,4,4,4,4,5,5,4,4,4
+4/6/2026 23:01:07,Aman,Below 18,others,"Distract myself (music, phone, gaming, etc.)",1,4,2,1,2,4,2,2,2,4,1,3,4,3,3,3,4,5,5,4,4,5,3,3,3,3,4,4,4,4,5
+4/6/2026 23:01:10,Priya,Below 18,student,Sleep / avoid the situation,3,2,4,2,1,3,3,3,3,2,2,4,3,5,4,4,4,5,5,4,4,3,3,4,3,3,4,4,4,4,5
+4/6/2026 23:01:13,Priya,18-20,student,keep things to myself,2,3,1,4,2,4,3,3,3,1,4,3,5,5,4,4,4,3,3,4,4,4,4,4,3,3,3,3,5,5,4
+4/6/2026 23:01:16,Aman,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,2,2,4,1,2,2,2,2,1,1,4,4,5,5,4,5,5,4,4,5,3,4,4,5,5,4,5,4,4,4
+4/6/2026 23:01:18,Sneha,18-20,Working Professional,Sleep / avoid the situation,3,2,3,3,3,2,3,4,2,1,1,2,4,4,5,3,5,4,4,4,5,4,5,3,5,4,4,4,4,3,5
+4/6/2026 23:01:21,Rahul,Below 18,Working Professional,Sleep / avoid the situation,3,2,1,3,3,1,2,2,4,2,1,2,4,4,4,5,5,4,3,4,4,4,4,4,3,5,4,4,4,5,4
+4/6/2026 23:01:24,Priya,18-20,Working Professional,I’m not sure,2,2,1,3,2,1,2,2,1,2,1,1,4,4,3,3,4,4,3,5,3,4,5,5,4,4,4,4,4,5,3
+4/6/2026 23:01:26,Rahul,21-25,student,Sleep / avoid the situation,2,3,2,2,3,2,1,1,2,3,3,1,4,4,4,4,4,3,4,4,4,3,3,4,4,5,4,5,4,5,4
+4/6/2026 23:01:29,Sneha,18-20,others,Talk to someone,2,4,3,3,4,4,2,2,3,1,3,4,4,4,4,3,5,4,3,3,4,4,4,5,3,5,3,3,4,3,5
+4/6/2026 23:01:32,Rahul,25 above,student,Sleep / avoid the situation,2,2,4,1,1,2,2,2,2,3,4,1,5,4,4,5,4,4,4,4,4,3,3,4,4,4,4,3,4,3,3
+4/6/2026 23:01:34,Aman,Below 18,Working Professional,"Distract myself (music, phone, gaming, etc.)",4,3,4,1,2,1,2,2,2,2,2,4,5,4,4,3,4,4,4,5,4,4,4,5,5,4,5,4,3,4,4
+4/6/2026 23:01:36,Priya,18-20,others,keep things to myself,3,2,2,4,2,3,1,3,1,3,3,2,3,4,4,4,5,4,5,5,5,5,5,5,4,4,4,3,4,5,3
+4/6/2026 23:01:39,Neha,25 above,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,2,3,2,2,2,2,1,2,4,3,4,4,5,4,3,4,3,5,4,4,4,4,5,5,4,5,5,3,3,4
+4/6/2026 23:01:43,Arjun,Below 18,others,Sleep / avoid the situation,3,4,4,1,3,3,2,2,3,2,4,2,5,5,4,5,5,4,5,3,4,5,4,4,5,5,5,4,3,4,5
+4/6/2026 23:01:46,Neha,18-20,Working Professional,I’m not sure,1,3,4,1,1,3,1,1,2,2,3,3,4,5,4,4,3,5,4,3,3,5,5,4,4,5,5,4,5,4,5
+4/6/2026 23:01:48,Rahul,25 above,Working Professional,"Distract myself (music, phone, gaming, etc.)",4,2,2,4,2,4,2,1,4,4,3,4,4,3,4,4,3,4,4,4,5,5,4,3,5,4,4,4,5,4,4
+4/6/2026 23:01:51,Rahul,25 above,student,I’m not sure,3,1,2,3,3,3,3,2,3,2,3,2,4,4,5,4,4,4,4,4,5,3,5,5,3,3,3,4,3,3,5
+4/6/2026 23:01:53,Neha,Below 18,student,Sleep / avoid the situation,3,1,3,3,2,2,1,4,1,4,1,2,3,4,4,3,4,3,4,3,3,3,5,5,3,3,4,3,4,5,3
+4/6/2026 23:01:56,Neha,25 above,others,Talk to someone,3,3,3,3,3,3,2,1,2,3,2,1,5,4,5,3,5,4,5,4,3,4,3,4,4,5,3,5,5,3,3
+4/6/2026 23:01:59,Aman,18-20,others,Sleep / avoid the situation,1,3,1,3,3,3,4,2,3,2,4,4,4,4,3,5,5,4,5,4,4,5,3,5,5,4,5,3,3,4,3
+4/6/2026 23:02:02,Priya,25 above,student,I’m not sure,2,2,2,1,4,2,2,1,4,2,3,2,5,4,5,3,5,3,4,4,4,5,5,5,5,5,5,5,5,4,5
+4/6/2026 23:02:05,Aman,Below 18,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,1,2,2,4,3,4,4,2,1,1,1,4,4,3,4,5,5,4,4,5,5,4,4,5,4,5,3,5,4,3
+4/6/2026 23:02:08,Sneha,Below 18,student,keep things to myself,2,2,3,3,3,4,4,2,3,3,3,4,5,4,4,3,4,4,5,4,4,4,5,4,4,4,5,3,4,5,5
+4/6/2026 23:02:11,Sneha,21-25,Working Professional,I’m not sure,4,2,2,1,3,4,2,2,2,2,4,2,3,5,4,5,5,5,4,4,5,3,3,5,4,3,3,3,4,4,3
+4/6/2026 23:02:14,Neha,18-20,Working Professional,keep things to myself,1,1,4,2,3,2,1,3,3,1,4,1,5,3,4,4,4,4,3,5,3,3,5,5,3,4,5,4,4,5,4
+4/6/2026 23:02:17,Arjun,Below 18,Working Professional,"Distract myself (music, phone, gaming, etc.)",3,2,3,1,3,3,2,2,1,1,3,2,5,3,5,3,4,3,5,5,5,3,5,4,5,4,4,4,4,4,3
+4/6/2026 23:02:19,Neha,25 above,others,Talk to someone,3,3,1,1,2,1,1,3,3,4,1,3,4,4,4,4,4,5,4,3,5,4,5,3,4,5,3,4,5,5,4
+4/6/2026 23:02:22,Priya,Below 18,Working Professional,Sleep / avoid the situation,2,1,1,2,1,4,2,3,3,4,1,3,4,3,4,5,4,4,3,4,4,5,5,5,4,3,3,5,4,4,4
+4/6/2026 23:02:27,Arjun,21-25,others,"Distract myself (music, phone, gaming, etc.)",4,4,1,3,3,2,4,1,3,4,3,3,5,4,3,5,4,3,4,5,3,3,4,4,4,5,3,4,4,4,4
+4/6/2026 23:02:31,Neha,18-20,Working Professional,I’m not sure,1,2,2,3,4,2,4,3,2,2,3,1,5,5,5,4,5,4,3,4,5,5,5,5,3,4,5,3,4,5,3
+4/6/2026 23:02:34,Rahul,Below 18,Working Professional,Sleep / avoid the situation,2,2,2,3,4,2,4,4,2,3,2,1,4,4,4,5,4,5,4,4,5,5,5,5,4,5,5,4,5,4,4
+4/6/2026 23:02:37,Rahul,18-20,others,Talk to someone,2,1,2,4,2,1,3,3,3,2,2,3,3,5,4,5,4,4,5,4,3,5,4,4,5,4,3,3,5,4,4
+4/6/2026 23:02:42,Rahul,18-20,student,Talk to someone,2,4,4,3,2,1,3,4,2,4,3,4,3,4,5,4,3,3,4,5,4,3,4,5,5,4,4,5,5,4,4
+4/6/2026 23:02:47,Priya,21-25,student,Talk to someone,3,4,3,4,4,3,3,2,2,1,3,1,4,5,4,4,4,4,3,3,5,5,4,4,4,4,4,3,5,5,5
+4/6/2026 23:02:51,Priya,21-25,others,Sleep / avoid the situation,3,3,4,2,4,3,1,2,2,4,3,1,5,3,4,4,5,4,5,5,4,4,4,5,4,5,4,4,3,4,3
+4/6/2026 23:02:54,Neha,Below 18,others,keep things to myself,3,2,3,1,4,3,4,3,4,4,2,2,5,4,4,4,4,3,4,5,4,5,5,5,4,4,5,4,5,5,4
+4/6/2026 23:02:57,Aman,25 above,others,I’m not sure,2,3,3,2,3,3,1,2,3,3,2,4,4,3,5,4,5,4,4,4,4,4,4,5,4,5,5,5,5,5,3
+4/6/2026 23:03:00,Aman,Below 18,student,Talk to someone,1,1,4,2,4,4,3,3,1,1,2,3,5,5,4,5,5,3,4,3,4,5,4,5,4,4,4,4,4,4,5
+4/6/2026 23:03:03,Priya,21-25,student,"Distract myself (music, phone, gaming, etc.)",3,2,3,4,1,2,1,2,3,2,3,2,4,4,4,4,4,4,5,4,3,5,5,4,4,5,4,4,3,4,3
+4/6/2026 23:03:07,Priya,25 above,others,Talk to someone,3,1,3,3,4,3,2,2,2,1,1,2,3,4,4,5,3,4,4,3,5,4,3,3,3,4,4,4,5,3,4
+4/6/2026 23:03:11,Neha,Below 18,others,Sleep / avoid the situation,2,1,4,2,2,1,1,3,3,4,4,3,4,4,3,4,4,4,4,5,5,5,3,4,5,4,4,4,5,5,3
+4/6/2026 23:03:14,Aman,18-20,Working Professional,Sleep / avoid the situation,2,4,2,3,4,4,3,1,2,1,4,2,4,4,5,3,3,3,3,3,4,4,3,3,5,4,3,3,5,5,5
+4/6/2026 23:03:17,Arjun,Below 18,student,Talk to someone,2,3,4,3,3,3,2,1,4,1,3,4,5,3,4,5,4,4,4,4,3,4,4,3,4,4,5,4,4,4,5
+4/6/2026 23:03:21,Rahul,21-25,others,"Distract myself (music, phone, gaming, etc.)",3,1,2,2,2,2,4,2,2,2,1,4,3,4,4,4,3,3,4,5,4,4,4,5,4,4,3,4,3,4,4
+4/6/2026 23:03:24,Rahul,25 above,student,Sleep / avoid the situation,4,4,2,2,4,2,2,1,3,2,3,2,4,4,5,3,3,3,4,5,5,4,4,5,5,4,3,4,4,3,3
+4/6/2026 23:03:28,Rahul,18-20,others,I’m not sure,3,4,2,3,2,1,2,3,2,3,2,3,4,4,5,5,4,3,5,4,4,4,4,3,5,4,3,4,4,5,3
+4/6/2026 23:03:31,Priya,18-20,others,"Distract myself (music, phone, gaming, etc.)",4,3,1,1,2,3,3,3,3,1,3,1,3,4,4,4,4,5,3,5,4,3,4,5,4,4,3,4,4,4,4
+4/6/2026 23:03:36,Rahul,25 above,others,I’m not sure,1,1,4,2,3,1,4,3,2,2,3,3,5,5,3,5,4,4,4,3,4,5,5,5,4,4,4,3,4,4,4
+4/6/2026 23:03:39,Priya,25 above,others,keep things to myself,1,4,3,1,3,1,4,2,3,4,1,3,5,5,4,5,4,4,5,3,4,5,4,5,4,3,5,4,4,3,3
+4/6/2026 23:03:42,Neha,25 above,student,"Distract myself (music, phone, gaming, etc.)",1,1,1,1,3,3,4,3,1,2,2,1,5,4,4,5,5,4,5,3,5,4,4,5,3,4,4,5,4,3,4
+4/6/2026 23:03:46,Priya,Below 18,Working Professional,I’m not sure,1,2,1,3,4,4,3,3,4,3,2,2,3,4,5,3,3,4,5,4,4,5,5,3,5,4,4,4,3,4,3
+4/6/2026 23:03:49,Rahul,Below 18,Working Professional,Sleep / avoid the situation,1,3,2,4,3,2,4,1,1,3,4,3,5,3,4,5,3,4,4,4,3,4,5,5,5,4,4,4,5,4,5
+4/6/2026 23:03:53,Aman,25 above,Working Professional,I’m not sure,2,3,4,3,4,1,3,1,2,1,4,3,4,4,3,4,4,4,4,4,4,5,4,5,4,4,5,4,5,4,5
+4/6/2026 23:03:56,Priya,Below 18,Working Professional,I’m not sure,3,2,4,2,3,3,2,3,2,1,3,2,5,5,4,4,5,4,3,5,5,5,5,3,3,5,4,5,5,5,5
+4/6/2026 23:04:00,Priya,Below 18,Working Professional,"Distract myself (music, phone, gaming, etc.)",4,2,4,3,3,1,3,3,3,2,3,4,4,4,4,5,4,5,4,4,4,4,4,5,5,5,4,5,4,5,3
+4/6/2026 23:04:04,Neha,21-25,others,keep things to myself,1,4,2,4,2,4,3,1,1,3,1,2,4,5,4,3,3,5,5,5,5,4,3,3,3,4,4,3,4,5,4
+4/6/2026 23:04:07,Priya,25 above,student,Talk to someone,3,2,2,4,4,4,2,3,3,3,3,3,4,4,4,4,4,4,4,4,3,3,4,5,5,5,4,5,4,4,3
+4/6/2026 23:04:11,Neha,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,2,3,3,4,1,2,4,2,2,3,1,4,4,4,4,3,4,5,5,4,4,4,3,5,4,4,4,3,4,5
+4/6/2026 23:04:14,Arjun,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,2,2,2,2,4,4,1,4,4,1,4,5,3,5,5,3,3,4,4,3,4,5,5,4,5,4,5,4,4,4
+4/6/2026 23:04:18,Rahul,25 above,student,"Distract myself (music, phone, gaming, etc.)",3,2,3,1,2,3,1,2,4,2,1,2,4,4,5,4,5,4,4,4,4,5,3,3,5,3,4,3,4,4,3
+4/6/2026 23:04:20,Arjun,21-25,others,keep things to myself,4,3,2,2,4,2,4,2,2,2,3,2,5,5,5,4,4,3,4,4,4,4,4,4,4,4,3,4,4,4,3
+4/6/2026 23:04:24,Arjun,21-25,others,I’m not sure,2,4,3,2,3,3,1,4,1,1,2,1,5,4,3,3,4,5,4,3,4,4,5,5,4,4,4,3,4,3,4
+4/6/2026 23:04:27,Sneha,25 above,others,I’m not sure,3,2,4,3,4,4,2,3,1,2,1,2,4,5,5,5,4,3,4,4,4,4,3,5,3,4,3,3,5,4,4
+4/6/2026 23:04:31,Aman,21-25,Working Professional,"Distract myself (music, phone, gaming, etc.)",2,2,3,1,2,4,3,4,4,1,3,4,4,4,4,4,5,5,5,3,3,4,5,4,4,5,4,3,3,4,4
+4/6/2026 23:04:34,Rahul,18-20,Working Professional,Talk to someone,1,4,3,4,1,1,1,3,4,2,2,2,4,5,4,4,4,3,4,4,3,3,5,3,5,4,5,4,4,5,5
+4/6/2026 23:04:38,Priya,25 above,student,Talk to someone,1,3,3,4,3,1,4,3,2,1,3,2,3,4,4,4,5,4,4,5,4,5,3,4,4,4,4,4,5,5,5
+4/6/2026 23:04:41,Sneha,18-20,student,"Distract myself (music, phone, gaming, etc.)",4,4,2,2,3,4,3,1,2,2,1,2,4,4,5,4,5,4,3,4,5,4,3,4,4,4,5,5,5,5,5
+4/6/2026 23:04:45,Rahul,21-25,student,"Distract myself (music, phone, gaming, etc.)",3,1,3,1,2,1,4,3,4,4,3,3,4,5,3,4,5,5,4,4,5,4,4,4,5,4,4,5,4,3,3
+4/6/2026 23:04:48,Neha,21-25,Working Professional,keep things to myself,3,2,2,1,1,1,4,3,2,4,2,3,4,4,4,5,3,4,4,5,4,4,4,4,5,5,5,5,4,4,4
+4/6/2026 23:04:51,Aman,Below 18,Working Professional,Talk to someone,1,4,2,3,1,1,2,1,2,2,4,4,4,4,4,4,4,3,4,5,5,4,3,4,4,4,3,4,4,4,4
+4/6/2026 23:04:54,Priya,21-25,Working Professional,keep things to myself,3,1,2,2,2,1,1,4,2,2,4,1,3,5,5,5,4,5,4,5,5,4,4,4,4,4,4,4,4,3,4
+4/6/2026 23:04:57,Neha,Below 18,student,keep things to myself,4,2,3,1,2,1,4,2,4,4,2,3,5,3,5,5,4,4,3,3,5,4,4,4,4,3,5,4,3,4,5
+4/6/2026 23:04:59,Arjun,25 above,student,Sleep / avoid the situation,2,3,4,1,2,2,3,2,1,4,2,1,3,4,5,3,4,3,3,4,4,4,5,5,4,3,4,4,4,5,3
+4/6/2026 23:05:02,Priya,21-25,Working Professional,keep things to myself,2,4,3,4,3,4,2,4,3,1,3,3,5,5,5,4,5,5,3,3,5,4,4,4,5,4,5,3,4,4,3
+4/6/2026 23:05:05,Neha,25 above,student,Talk to someone,2,4,4,2,1,1,2,2,1,3,2,3,4,5,4,4,4,3,4,5,5,4,4,5,5,3,5,4,4,4,5
+4/6/2026 23:07:19,Neha,Below 18,student,"Distract myself (music, phone, gaming, etc.)",1,4,1,3,2,1,3,1,1,1,3,2,3,4,3,4,4,4,5,4,4,4,4,3,5,3,5,4,4,5,4
+4/6/2026 23:07:22,Neha,25 above,student,Sleep / avoid the situation,3,3,1,4,2,2,2,1,2,4,2,3,4,3,3,4,4,4,3,4,3,3,4,3,4,3,4,4,5,3,4
+4/6/2026 23:07:25,Rahul,21-25,student,I’m not sure,3,2,2,3,4,4,3,4,2,2,3,3,4,5,4,4,4,4,3,4,5,5,3,5,4,4,5,4,4,5,5
+4/6/2026 23:07:29,Aman,25 above,student,Talk to someone,3,3,2,3,1,1,3,3,2,2,2,4,4,5,4,3,4,4,4,5,5,3,5,5,4,5,5,4,3,4,3
+4/6/2026 23:07:32,Priya,18-20,others,I’m not sure,2,4,2,1,1,3,1,2,3,1,2,3,5,4,4,3,4,4,4,5,3,4,3,3,4,4,5,4,4,4,3
+4/6/2026 23:07:37,Arjun,21-25,student,Sleep / avoid the situation,2,1,4,2,2,4,2,4,3,2,2,3,4,4,4,3,3,4,4,3,3,4,4,3,5,4,4,4,3,4,4
+4/6/2026 23:07:41,Arjun,25 above,Working Professional,I’m not sure,2,4,4,3,2,1,3,4,2,2,4,2,4,3,3,4,4,3,3,5,4,5,4,3,5,5,5,4,3,5,4
+4/6/2026 23:07:45,Priya,Below 18,student,keep things to myself,2,3,2,2,4,4,3,3,1,2,3,2,4,5,5,4,4,4,3,4,5,4,3,5,5,5,4,4,3,4,4
+4/6/2026 23:07:48,Priya,21-25,Working Professional,keep things to myself,1,3,1,1,1,4,4,2,4,4,3,3,4,5,3,4,4,5,5,5,3,5,4,5,4,4,4,5,5,4,4
+4/6/2026 23:07:52,Neha,25 above,others,I’m not sure,1,3,2,2,3,1,1,3,3,2,3,4,5,5,5,5,4,4,3,4,4,4,4,3,3,4,4,3,4,5,4
+4/6/2026 23:07:55,Priya,21-25,student,"Distract myself (music, phone, gaming, etc.)",4,3,4,1,3,3,3,1,1,1,1,2,3,4,5,3,4,4,4,5,3,4,3,5,4,5,5,5,4,5,3
+4/6/2026 23:07:58,Priya,18-20,Working Professional,keep things to myself,2,2,2,2,2,3,4,2,1,1,3,2,4,5,4,3,4,4,5,4,4,5,5,5,4,4,5,4,5,5,3
+4/6/2026 23:08:02,Aman,18-20,student,"Distract myself (music, phone, gaming, etc.)",2,2,3,1,1,2,1,1,2,3,3,2,5,4,3,5,5,4,5,5,5,4,5,5,5,4,4,4,3,4,4
+4/6/2026 23:08:06,Neha,25 above,others,"Distract myself (music, phone, gaming, etc.)",3,4,1,4,3,3,2,2,3,2,2,4,3,4,5,3,4,5,3,5,4,3,3,4,5,5,4,4,5,3,5
+4/6/2026 23:08:09,Priya,21-25,Working Professional,keep things to myself,1,3,3,4,3,2,1,4,3,3,2,3,3,3,3,3,5,5,5,3,4,5,4,4,4,4,5,4,4,4,5
+4/6/2026 23:08:14,Sneha,25 above,Working Professional,I’m not sure,3,3,4,2,1,2,3,2,2,2,3,4,3,3,3,4,4,5,3,5,5,4,5,5,3,5,5,5,4,4,5
+4/6/2026 23:12:47,Neha,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",3,3,2,2,3,4,2,1,2,4,4,2,4,3,4,4,4,3,4,4,4,4,4,5,5,4,4,5,4,5,3
+4/6/2026 23:12:51,Rahul,Below 18,student,Sleep / avoid the situation,2,4,1,1,4,2,1,4,3,1,3,3,4,5,4,4,4,4,4,4,4,3,3,4,5,3,4,5,3,4,4
+4/6/2026 23:12:55,Aman,18-20,others,keep things to myself,3,2,1,4,4,1,1,1,4,3,3,2,4,3,5,5,4,5,4,4,5,4,4,3,4,3,5,3,4,4,4
+4/6/2026 23:12:58,Arjun,Below 18,Working Professional,I’m not sure,2,2,2,3,2,2,4,2,2,1,1,4,4,4,4,5,3,4,4,4,4,4,5,5,4,4,3,5,4,5,3
+4/6/2026 23:13:01,Priya,Below 18,student,I’m not sure,3,2,3,1,2,4,2,2,3,3,3,2,3,4,3,3,4,4,5,5,4,5,5,5,3,5,4,5,4,5,4
+4/6/2026 23:13:05,Arjun,18-20,Working Professional,I’m not sure,1,4,4,2,2,4,2,2,1,3,2,2,3,5,4,5,3,5,5,4,4,4,4,4,3,3,4,3,4,4,5
+4/6/2026 23:13:09,Aman,21-25,student,Sleep / avoid the situation,4,1,2,3,4,3,3,2,4,3,2,4,4,5,3,5,4,4,4,4,5,4,5,5,4,4,4,4,5,4,4
+4/6/2026 23:13:13,Neha,21-25,others,Sleep / avoid the situation,3,2,2,2,1,3,3,3,3,2,4,4,4,4,4,5,4,5,3,3,3,5,4,4,4,5,5,5,4,4,4
+4/6/2026 23:13:17,Sneha,18-20,others,Sleep / avoid the situation,4,4,1,2,3,2,3,1,3,2,2,1,3,5,4,5,3,4,5,4,5,5,5,5,4,4,5,5,4,5,4
+4/6/2026 23:13:20,Sneha,18-20,others,Sleep / avoid the situation,1,2,3,2,2,3,2,2,4,4,4,4,5,4,5,4,4,5,3,5,3,4,5,3,4,3,5,4,4,5,5
+4/6/2026 23:13:24,Arjun,25 above,student,"Distract myself (music, phone, gaming, etc.)",3,4,1,1,4,2,3,2,4,4,3,3,3,4,5,4,5,3,3,4,4,4,4,5,4,5,5,4,4,5,3
+4/6/2026 23:13:28,Aman,Below 18,Working Professional,Sleep / avoid the situation,3,4,1,3,4,3,3,1,3,3,3,2,4,3,4,5,4,4,4,4,5,4,3,4,3,4,4,4,4,5,3
+4/6/2026 23:13:31,Neha,25 above,Working Professional,keep things to myself,3,2,2,3,4,3,3,3,2,4,4,2,3,3,5,4,3,5,4,4,5,4,3,3,5,4,3,4,4,4,4
+4/6/2026 23:13:37,Neha,21-25,student,Sleep / avoid the situation,1,1,3,2,3,1,1,3,2,3,3,4,4,4,5,4,4,4,5,5,4,4,4,4,3,5,4,5,4,5,5
+4/6/2026 23:13:40,Aman,18-20,student,I’m not sure,4,4,1,2,1,3,1,2,4,4,2,4,4,4,5,4,4,4,4,4,4,3,3,3,5,3,4,4,5,3,5
+4/6/2026 23:13:43,Neha,Below 18,others,Talk to someone,1,3,3,3,2,2,2,1,4,2,3,3,5,4,4,4,3,4,3,4,5,3,5,5,5,3,5,4,5,5,5
+4/6/2026 23:13:46,Priya,25 above,others,Sleep / avoid the situation,1,2,3,4,4,2,2,3,3,2,2,2,5,4,3,4,4,3,4,5,3,5,5,4,4,4,4,5,3,4,4
+4/6/2026 23:13:49,Priya,Below 18,student,Sleep / avoid the situation,2,4,1,3,2,1,2,4,2,3,4,1,5,3,3,3,5,4,4,5,4,5,3,4,4,3,5,4,4,4,5
+4/6/2026 23:13:52,Sneha,18-20,student,keep things to myself,1,1,2,4,3,1,1,1,1,1,2,1,4,4,3,4,4,5,4,5,4,4,4,4,4,4,5,3,5,4,4
+4/6/2026 23:13:55,Sneha,25 above,Working Professional,"Distract myself (music, phone, gaming, etc.)",2,1,2,2,4,3,1,2,2,3,4,3,5,4,4,5,5,3,4,5,5,3,5,4,5,4,4,5,5,5,4
+4/6/2026 23:13:59,Aman,18-20,others,Talk to someone,1,1,1,1,3,1,1,3,2,4,3,4,5,4,5,4,4,4,3,3,3,4,5,5,5,4,5,4,3,3,4
+4/6/2026 23:14:02,Neha,25 above,others,Sleep / avoid the situation,4,3,3,2,3,2,2,1,2,3,2,4,4,5,4,4,5,4,4,4,4,5,4,5,5,4,3,5,3,4,4
+4/6/2026 23:14:06,Arjun,18-20,student,Talk to someone,3,3,2,3,3,3,4,3,4,4,3,2,4,5,4,4,5,4,4,5,3,5,5,5,4,5,5,3,4,5,4
+4/6/2026 23:14:09,Arjun,25 above,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,4,3,4,3,3,4,4,2,1,2,2,4,3,4,4,4,3,5,5,3,4,3,5,5,5,4,4,3,5,4
+4/6/2026 23:14:12,Arjun,21-25,others,Talk to someone,3,4,3,2,2,1,3,2,4,2,3,3,4,4,4,5,4,4,4,4,4,4,3,3,5,3,5,4,3,4,4
+4/6/2026 23:14:15,Arjun,18-20,student,Sleep / avoid the situation,2,3,2,3,2,3,4,3,1,4,4,2,4,4,3,4,5,5,4,4,4,5,3,4,5,4,3,4,4,5,5
+4/6/2026 23:14:19,Sneha,Below 18,student,I’m not sure,2,2,3,2,3,2,2,3,2,4,4,1,4,4,4,5,4,3,4,5,4,5,4,4,3,5,4,4,4,4,4
+4/6/2026 23:14:22,Rahul,25 above,student,"Distract myself (music, phone, gaming, etc.)",2,3,3,4,4,4,2,1,3,3,3,1,4,4,5,5,4,4,4,4,5,5,5,3,4,4,3,5,5,4,4
+4/6/2026 23:19:27,Arjun,21-25,Working Professional,"Distract myself (music, phone, gaming, etc.)",2,3,3,3,4,4,3,3,4,2,3,4,4,4,4,4,3,3,2,3,4,4,2,4,4,4,2,3,3,2,3
+4/6/2026 23:19:32,Priya,Below 18,Working Professional,keep things to myself,5,5,5,5,4,5,4,4,5,4,5,4,1,2,1,2,2,2,2,2,2,2,1,1,2,1,2,1,1,1,2
+4/6/2026 23:19:36,Sneha,Below 18,Working Professional,keep things to myself,4,4,5,4,5,5,4,5,5,5,5,4,1,2,2,2,2,2,2,1,2,1,1,1,2,2,2,1,2,2,1
+4/6/2026 23:19:41,Priya,21-25,Working Professional,I’m not sure,2,2,2,1,5,1,4,5,3,3,2,3,1,1,5,2,5,1,3,5,2,2,2,5,3,5,1,3,4,4,3
+4/6/2026 23:19:46,Sneha,18-20,Working Professional,keep things to myself,2,2,2,2,1,1,1,1,1,2,1,2,4,4,4,5,4,5,5,5,5,4,4,5,4,5,5,5,4,4,4
+4/6/2026 23:19:52,Sneha,21-25,student,I’m not sure,2,2,2,1,2,2,2,1,2,2,1,2,5,5,5,4,4,4,4,4,4,4,5,5,5,4,4,4,5,5,4
+4/6/2026 23:19:57,Neha,25 above,others,Talk to someone,2,4,3,3,4,3,4,3,4,2,3,4,3,4,4,4,3,2,4,4,3,4,4,4,2,4,4,3,2,2,2
+4/6/2026 23:20:06,Aman,Below 18,student,"Distract myself (music, phone, gaming, etc.)",1,5,4,5,1,3,3,4,2,4,1,3,4,1,5,5,1,5,4,1,2,5,4,1,5,1,3,5,1,1,4
+4/6/2026 23:20:10,Priya,21-25,others,"Distract myself (music, phone, gaming, etc.)",5,5,4,4,4,4,5,4,4,4,4,4,1,2,2,1,2,2,2,2,2,1,1,1,1,2,2,2,1,2,2
+4/6/2026 23:20:14,Priya,25 above,student,Sleep / avoid the situation,4,4,4,5,4,5,5,4,4,5,5,4,2,1,2,2,1,1,1,2,2,2,2,1,2,1,1,1,2,2,2
+4/6/2026 23:20:23,Priya,Below 18,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,5,5,1,2,1,4,4,3,1,4,1,5,5,3,3,4,1,1,1,5,4,3,3,2,4,4,1,5,1,1
+4/6/2026 23:20:29,Neha,18-20,Working Professional,Talk to someone,2,5,3,1,2,2,4,5,5,1,4,4,4,4,5,4,2,4,4,3,1,2,1,3,4,1,4,2,4,2,4
+4/6/2026 23:20:35,Neha,21-25,student,Talk to someone,4,4,4,4,4,5,4,5,4,5,4,5,1,2,1,1,2,1,2,1,1,2,2,2,1,2,1,1,2,2,1
+4/6/2026 23:20:40,Neha,25 above,student,"Distract myself (music, phone, gaming, etc.)",5,5,5,4,5,5,5,4,4,4,4,4,1,1,1,1,1,1,2,2,1,1,2,2,1,1,2,2,1,1,2
+4/6/2026 23:20:45,Priya,18-20,others,I’m not sure,2,4,4,5,3,3,4,4,1,4,3,3,2,1,5,2,4,5,5,3,4,5,1,1,5,3,3,4,3,5,2
+4/6/2026 23:20:49,Priya,Below 18,others,Sleep / avoid the situation,4,4,5,4,5,5,4,4,5,5,5,5,2,1,1,1,1,2,2,2,1,2,2,1,2,1,2,2,2,1,1
+4/6/2026 23:20:54,Aman,Below 18,others,Talk to someone,2,2,1,2,2,2,1,2,2,1,2,2,4,4,5,4,5,4,5,4,5,5,4,4,4,4,5,5,5,4,4
+4/6/2026 23:20:58,Aman,18-20,others,Sleep / avoid the situation,5,4,5,5,4,5,5,4,5,4,4,4,2,2,1,1,2,2,1,1,2,1,2,1,1,1,1,2,1,1,2
+4/6/2026 23:21:02,Aman,21-25,others,keep things to myself,1,1,2,1,1,2,1,2,1,2,1,1,5,5,5,5,5,5,4,4,4,4,4,4,5,5,4,4,4,5,4
+4/6/2026 23:21:06,Aman,21-25,others,keep things to myself,1,5,5,3,2,1,2,1,1,3,2,5,3,5,1,3,3,3,2,3,5,3,2,3,5,3,1,4,3,5,5
+4/6/2026 23:21:10,Sneha,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",3,2,3,3,3,4,3,4,4,4,3,2,3,3,2,2,4,4,4,3,4,4,2,3,4,2,3,4,4,2,2
+4/6/2026 23:21:17,Aman,18-20,others,"Distract myself (music, phone, gaming, etc.)",2,1,2,2,1,2,1,1,1,1,1,2,4,5,5,4,5,4,5,5,5,4,4,5,5,4,5,5,4,5,5
+4/6/2026 23:21:23,Arjun,25 above,student,keep things to myself,2,3,2,2,2,2,3,3,3,3,2,2,4,2,3,4,4,2,3,3,3,3,2,4,4,4,4,2,2,3,3
+4/6/2026 23:21:27,Arjun,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",5,5,4,5,4,5,5,5,4,5,5,5,1,1,1,1,2,2,1,2,1,2,1,1,2,1,1,1,2,1,2
+4/6/2026 23:21:31,Rahul,21-25,Working Professional,Talk to someone,4,4,4,5,5,5,4,4,5,5,5,5,2,2,1,1,2,1,2,2,2,1,2,1,2,2,1,1,1,1,2
+4/6/2026 23:21:35,Rahul,18-20,others,keep things to myself,4,4,5,5,5,5,5,5,5,4,5,4,2,1,2,2,1,2,2,1,2,1,2,1,2,2,2,2,2,2,2
+4/6/2026 23:21:39,Arjun,18-20,others,"Distract myself (music, phone, gaming, etc.)",4,2,2,3,3,3,3,2,4,4,4,3,3,4,4,2,3,2,4,2,4,2,2,2,3,4,3,4,4,2,2
+4/6/2026 23:21:44,Rahul,25 above,Working Professional,Talk to someone,4,5,4,4,5,4,5,4,4,5,5,5,2,1,2,2,1,1,2,1,1,2,2,1,1,1,1,2,1,2,2
+4/6/2026 23:21:47,Rahul,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",5,1,5,4,1,5,3,3,2,2,5,5,2,5,1,5,2,3,4,1,4,3,5,1,4,1,4,1,3,2,2
+4/6/2026 23:21:52,Neha,18-20,Working Professional,I’m not sure,2,2,2,2,2,1,1,1,1,1,2,1,4,5,5,4,5,5,5,5,4,5,5,5,5,4,4,5,4,4,4
+4/6/2026 23:21:55,Aman,Below 18,Working Professional,keep things to myself,5,4,4,4,5,5,4,5,5,5,5,5,2,2,1,2,1,2,2,1,1,1,1,2,1,1,1,2,2,1,1
+4/6/2026 23:21:59,Neha,21-25,student,I’m not sure,5,5,4,4,4,5,4,4,5,4,5,4,1,1,2,1,1,2,2,1,2,2,1,1,2,1,2,1,2,2,2
+4/6/2026 23:22:04,Priya,Below 18,Working Professional,keep things to myself,1,1,1,1,1,2,1,1,1,1,2,2,4,4,5,5,4,4,5,5,5,4,4,5,4,4,4,5,4,4,5
+4/6/2026 23:22:08,Sneha,Below 18,Working Professional,I’m not sure,1,1,1,1,1,1,2,1,1,2,1,2,4,4,4,4,4,5,4,4,4,5,4,4,5,5,4,5,4,5,4
+4/6/2026 23:22:12,Priya,25 above,others,Talk to someone,1,1,1,2,1,1,1,2,1,2,1,2,4,5,5,5,5,5,5,4,4,5,5,5,5,4,4,5,4,4,5
+4/6/2026 23:22:16,Aman,18-20,Working Professional,Talk to someone,2,2,2,2,4,3,3,4,4,2,4,4,2,4,2,4,3,3,3,2,3,2,4,4,2,2,2,2,2,4,4
+4/6/2026 23:22:20,Arjun,25 above,student,Talk to someone,4,2,2,1,5,2,3,2,3,5,5,1,5,3,3,5,2,1,2,4,5,5,1,1,1,1,4,2,2,2,5
+4/6/2026 23:22:25,Priya,21-25,others,Talk to someone,2,2,2,2,1,2,1,2,1,2,1,2,5,4,5,5,5,4,4,4,4,4,4,5,5,5,5,5,5,5,5
+4/6/2026 23:22:29,Priya,25 above,others,Talk to someone,3,3,3,3,1,4,1,2,1,3,4,1,2,5,4,5,4,3,3,2,4,1,3,5,2,3,5,3,1,3,4
+4/6/2026 23:22:32,Aman,21-25,student,keep things to myself,4,4,5,4,5,4,5,5,5,4,4,5,2,2,2,1,2,2,2,1,1,2,2,1,1,2,1,1,1,2,1
+4/6/2026 23:22:36,Priya,25 above,Working Professional,"Distract myself (music, phone, gaming, etc.)",3,4,2,2,1,3,4,2,3,1,5,3,4,5,5,1,3,3,3,5,1,4,3,5,1,5,3,5,3,3,3
+4/6/2026 23:22:39,Aman,21-25,others,Talk to someone,3,3,5,5,1,3,5,3,5,4,2,3,2,5,1,2,3,5,5,2,5,4,3,3,2,5,5,1,2,1,2
+4/6/2026 23:22:44,Aman,21-25,others,Talk to someone,3,3,3,3,5,4,5,4,5,3,4,4,1,2,4,3,3,1,5,5,1,3,3,5,2,3,1,1,3,5,2
+4/6/2026 23:22:49,Sneha,Below 18,student,keep things to myself,5,4,5,4,5,5,5,5,5,5,5,5,2,2,1,2,2,2,2,1,1,1,1,2,1,2,2,2,2,1,2
+4/6/2026 23:22:54,Sneha,25 above,Working Professional,I’m not sure,2,2,1,4,2,4,3,3,2,2,2,4,3,5,1,2,5,1,4,1,3,1,3,3,3,5,3,4,4,2,3
+4/6/2026 23:22:58,Aman,18-20,others,"Distract myself (music, phone, gaming, etc.)",5,5,3,1,5,2,1,2,4,1,3,5,2,3,2,3,5,2,4,2,5,4,1,3,1,5,4,1,3,2,4
+4/6/2026 23:23:03,Priya,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,1,2,1,2,2,2,2,2,2,2,1,4,4,5,4,4,4,4,5,4,5,5,5,5,5,5,5,4,5,5
+4/6/2026 23:23:07,Aman,18-20,others,Sleep / avoid the situation,2,2,1,2,1,1,1,1,1,1,1,2,5,5,5,5,4,5,4,5,5,5,5,4,4,5,4,4,5,5,5
+4/6/2026 23:23:12,Rahul,21-25,others,I’m not sure,2,2,2,1,1,1,1,1,2,2,2,2,5,4,4,5,4,4,4,4,4,5,5,5,5,5,5,4,4,4,5
+4/6/2026 23:23:16,Neha,21-25,student,I’m not sure,1,5,3,3,3,2,3,4,5,1,1,4,5,1,1,5,5,3,2,4,4,1,1,2,4,4,3,2,5,4,3
+4/6/2026 23:23:19,Arjun,Below 18,Working Professional,Sleep / avoid the situation,3,5,4,4,1,5,1,2,4,4,2,2,3,4,5,1,4,4,4,2,3,1,5,1,1,3,3,4,1,2,5
+4/6/2026 23:23:24,Arjun,Below 18,others,Talk to someone,4,5,4,4,5,5,5,4,5,5,4,4,2,2,2,2,1,2,1,2,1,1,1,2,2,1,1,1,2,1,1
+4/6/2026 23:23:28,Aman,18-20,student,Sleep / avoid the situation,1,2,2,2,2,2,2,1,1,2,1,1,5,4,4,5,4,5,4,4,4,4,5,5,5,5,5,4,4,5,5
+4/6/2026 23:23:31,Rahul,Below 18,student,I’m not sure,5,5,5,5,5,4,4,5,4,5,5,5,2,2,2,1,2,2,2,1,1,2,2,1,2,1,1,2,2,1,1
+4/6/2026 23:23:35,Rahul,25 above,Working Professional,Talk to someone,5,5,5,3,5,1,3,5,3,2,5,4,4,1,1,5,3,5,1,5,1,3,1,1,5,2,1,1,3,1,4
+4/6/2026 23:23:39,Neha,25 above,others,Talk to someone,2,2,2,2,1,1,1,2,1,2,2,1,4,5,4,4,4,4,5,4,5,5,4,5,5,4,5,4,5,4,4
+4/6/2026 23:23:43,Aman,Below 18,others,"Distract myself (music, phone, gaming, etc.)",5,5,4,5,4,5,5,4,5,5,4,4,1,2,1,2,2,2,2,1,2,2,2,2,2,2,2,1,2,1,1
+4/6/2026 23:23:47,Arjun,25 above,Working Professional,keep things to myself,5,5,5,4,4,5,4,5,4,5,5,5,2,2,1,2,2,2,1,2,1,1,1,1,2,2,2,2,1,1,1
+4/6/2026 23:23:51,Rahul,Below 18,others,"Distract myself (music, phone, gaming, etc.)",4,4,3,4,2,3,4,2,3,2,3,4,4,2,2,2,4,2,4,2,2,3,3,3,4,3,3,4,2,2,4
+4/6/2026 23:23:55,Priya,25 above,others,keep things to myself,1,1,2,1,2,2,1,2,1,1,2,2,5,5,4,4,5,5,5,4,4,5,4,5,5,5,5,4,4,4,5
+4/6/2026 23:23:59,Arjun,21-25,student,Talk to someone,1,1,1,2,1,1,1,2,1,2,2,1,4,4,4,5,5,5,5,4,5,4,5,5,5,5,4,4,4,4,5
+4/6/2026 23:24:02,Sneha,18-20,Working Professional,keep things to myself,2,1,2,2,2,2,2,2,2,2,1,2,5,4,4,4,4,5,4,4,4,5,5,5,5,5,5,5,4,5,4
+4/6/2026 23:24:07,Sneha,21-25,Working Professional,Talk to someone,5,5,4,4,5,5,4,5,4,5,4,4,1,2,2,1,1,2,1,1,1,2,2,1,2,1,2,1,1,1,1
+4/6/2026 23:24:10,Neha,Below 18,others,I’m not sure,5,5,4,5,4,4,4,5,4,5,4,4,1,1,2,1,2,2,2,2,2,2,1,2,2,2,2,1,1,1,1
+4/6/2026 23:24:14,Aman,18-20,others,"Distract myself (music, phone, gaming, etc.)",5,4,4,4,5,5,4,4,4,4,5,5,1,1,2,2,1,1,1,2,1,1,1,1,2,1,2,2,1,1,2
+4/6/2026 23:24:18,Arjun,21-25,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,1,1,1,1,1,1,2,1,1,1,2,5,4,4,4,4,4,4,4,5,5,4,4,4,4,5,4,5,5,5
+4/6/2026 23:24:22,Sneha,25 above,Working Professional,"Distract myself (music, phone, gaming, etc.)",3,3,4,3,2,4,4,4,4,2,3,2,4,2,2,2,2,3,3,3,3,2,3,2,4,2,2,4,2,4,3
+4/6/2026 23:24:27,Sneha,25 above,others,Sleep / avoid the situation,3,3,2,4,4,3,4,3,4,3,2,4,3,3,3,4,3,3,3,4,3,4,2,2,2,4,4,2,4,2,4
+4/6/2026 23:24:31,Sneha,Below 18,Working Professional,Sleep / avoid the situation,4,4,2,4,3,4,3,4,2,2,4,2,3,2,4,2,3,2,4,4,2,4,3,4,3,2,2,4,2,3,2
+4/6/2026 23:24:35,Sneha,18-20,others,"Distract myself (music, phone, gaming, etc.)",5,5,4,5,4,4,5,4,4,5,4,4,2,1,1,2,2,1,2,2,1,2,2,1,1,1,2,2,2,2,1
+4/6/2026 23:24:41,Rahul,18-20,others,Sleep / avoid the situation,5,5,5,4,4,4,5,5,4,4,5,5,1,1,1,1,2,2,2,2,2,1,1,2,1,2,1,1,1,2,1
+4/6/2026 23:24:46,Rahul,18-20,student,keep things to myself,4,5,5,5,4,4,4,4,4,5,5,5,2,2,2,2,1,2,2,2,2,1,1,2,1,2,1,1,1,1,2
+4/6/2026 23:24:50,Sneha,Below 18,Working Professional,keep things to myself,1,2,2,2,2,1,2,2,2,1,1,2,5,5,5,5,4,4,4,4,4,5,5,4,5,4,5,5,4,4,5
+4/6/2026 23:24:57,Neha,18-20,Working Professional,Sleep / avoid the situation,5,5,4,4,4,4,4,5,4,5,5,4,1,1,2,2,2,2,2,2,1,2,2,1,1,1,2,2,2,2,2
+4/6/2026 23:25:01,Neha,25 above,others,keep things to myself,2,2,2,2,1,2,1,2,2,2,1,1,5,4,4,4,5,4,4,5,5,4,4,4,5,4,5,5,4,5,5
+4/6/2026 23:25:06,Aman,Below 18,others,Talk to someone,4,5,4,4,5,4,4,5,4,5,4,4,1,2,1,1,2,2,1,2,2,2,2,1,2,1,2,1,2,2,2
+4/6/2026 23:25:10,Aman,21-25,others,I’m not sure,2,3,4,4,3,3,3,3,2,4,4,3,2,2,2,3,4,2,4,4,2,2,4,2,2,2,3,2,3,2,4
+4/6/2026 23:25:14,Arjun,25 above,Working Professional,"Distract myself (music, phone, gaming, etc.)",5,3,3,1,5,3,5,2,5,4,3,4,4,2,2,5,2,2,4,1,2,2,4,1,1,2,5,5,3,3,4
+4/6/2026 23:25:18,Aman,18-20,student,"Distract myself (music, phone, gaming, etc.)",4,2,4,4,3,3,3,2,2,2,3,2,4,2,3,3,2,2,3,3,4,2,3,2,3,2,3,3,3,2,2
+4/6/2026 23:25:22,Rahul,21-25,student,"Distract myself (music, phone, gaming, etc.)",2,2,2,3,4,3,4,2,2,3,4,2,4,2,3,2,4,2,3,2,2,3,2,2,2,2,2,2,3,3,2
+4/6/2026 23:25:27,Neha,Below 18,student,keep things to myself,1,1,1,2,1,1,2,2,1,1,1,2,5,4,4,4,4,5,5,4,4,5,5,5,4,4,5,4,5,5,5
+4/6/2026 23:25:30,Priya,18-20,others,Talk to someone,2,4,4,2,2,4,4,3,4,3,4,2,2,4,4,2,2,2,2,2,3,3,4,2,4,3,3,3,4,4,4
+4/6/2026 23:25:34,Aman,21-25,Working Professional,"Distract myself (music, phone, gaming, etc.)",2,2,1,2,1,1,1,2,2,2,2,2,4,5,4,5,5,5,4,5,4,4,5,5,5,5,5,4,5,4,4
+4/6/2026 23:25:38,Neha,18-20,student,"Distract myself (music, phone, gaming, etc.)",5,4,4,4,5,4,5,5,5,4,4,5,2,2,1,1,1,2,2,2,1,1,1,1,2,2,2,2,1,1,1
+4/6/2026 23:25:42,Priya,25 above,student,Talk to someone,3,4,4,3,2,2,2,2,3,3,3,4,3,4,3,2,4,4,2,3,4,2,3,2,4,3,4,3,3,4,2
+4/6/2026 23:25:46,Priya,25 above,Working Professional,Sleep / avoid the situation,2,2,2,1,1,1,2,2,1,1,2,2,4,5,4,4,4,5,4,5,4,4,5,4,5,4,4,5,5,5,5
+4/6/2026 23:25:49,Priya,Below 18,Working Professional,Sleep / avoid the situation,4,2,5,4,1,3,3,2,5,3,2,2,1,3,4,4,4,3,2,2,2,4,3,3,1,5,1,4,4,3,2
+4/6/2026 23:25:52,Aman,18-20,others,"Distract myself (music, phone, gaming, etc.)",4,4,4,4,4,4,4,4,4,4,5,5,2,1,2,2,2,1,2,2,1,1,2,1,1,1,2,1,1,2,2
+4/6/2026 23:25:56,Priya,Below 18,others,I’m not sure,2,2,2,2,2,1,2,1,2,2,1,1,4,4,4,5,5,5,4,5,4,5,4,4,5,5,5,5,5,5,4
+4/6/2026 23:26:00,Sneha,25 above,others,Sleep / avoid the situation,4,4,5,4,5,4,5,4,5,5,4,4,1,1,2,2,2,1,1,2,2,2,1,2,2,1,1,2,2,2,2
+4/6/2026 23:26:04,Rahul,21-25,Working Professional,"Distract myself (music, phone, gaming, etc.)",4,4,4,5,4,4,5,5,5,5,5,4,1,1,2,1,2,1,2,1,2,1,1,2,2,2,1,1,1,1,2
+4/6/2026 23:26:07,Aman,18-20,Working Professional,Sleep / avoid the situation,3,4,2,3,2,2,2,3,3,4,4,4,3,4,3,2,3,4,3,3,3,4,4,4,3,2,4,2,3,4,3
+4/6/2026 23:26:11,Rahul,25 above,student,"Distract myself (music, phone, gaming, etc.)",5,5,5,4,5,5,5,4,5,4,4,4,1,1,2,1,1,2,2,2,1,1,2,2,2,2,2,2,2,2,1
+4/6/2026 23:26:16,Arjun,18-20,Working Professional,Sleep / avoid the situation,1,2,1,1,2,2,2,2,1,2,1,1,5,4,4,4,5,4,4,4,5,4,5,4,5,4,4,4,4,4,5
+4/6/2026 23:26:20,Arjun,18-20,student,"Distract myself (music, phone, gaming, etc.)",1,1,2,1,1,2,2,1,1,1,1,2,5,4,5,5,4,4,4,4,5,5,4,4,5,4,4,5,5,5,4
+4/6/2026 23:26:23,Sneha,Below 18,student,keep things to myself,1,1,1,1,2,1,2,2,1,1,2,2,5,5,5,5,4,5,4,5,5,5,5,5,5,5,4,5,5,4,5
+4/6/2026 23:26:27,Arjun,21-25,student,Talk to someone,3,2,3,2,2,4,4,4,2,4,2,4,4,2,4,4,2,4,2,2,3,2,2,4,4,4,4,2,3,3,4
+4/6/2026 23:26:30,Arjun,18-20,Working Professional,I’m not sure,5,2,4,3,4,4,1,2,2,3,2,1,3,4,5,2,4,1,3,3,3,2,4,1,1,3,1,1,3,2,2
+4/6/2026 23:26:34,Arjun,25 above,student,Sleep / avoid the situation,2,2,1,1,2,2,2,1,1,1,1,1,5,5,4,4,5,5,5,5,4,4,5,4,5,4,5,5,4,4,5
+4/6/2026 23:26:37,Sneha,18-20,Working Professional,Sleep / avoid the situation,4,2,2,2,4,3,4,2,3,4,4,3,2,3,3,4,2,3,2,4,4,4,2,4,2,3,4,2,4,2,3
+4/6/2026 23:26:41,Neha,18-20,others,keep things to myself,3,4,2,3,2,2,2,4,2,2,3,4,3,4,3,3,3,3,4,2,2,3,2,3,2,3,3,2,2,3,4
+4/6/2026 23:26:44,Priya,25 above,others,keep things to myself,3,2,2,4,2,4,2,3,3,3,2,4,4,3,2,4,2,3,4,4,3,3,3,4,3,3,3,4,4,4,2
+4/6/2026 23:26:48,Aman,25 above,student,Talk to someone,2,3,3,2,4,3,4,2,3,4,4,4,4,4,4,2,3,3,3,3,3,4,2,2,3,3,3,3,4,2,4
+4/6/2026 23:26:51,Neha,Below 18,others,"Distract myself (music, phone, gaming, etc.)",4,3,3,1,1,2,2,1,3,2,1,5,2,3,3,2,3,2,4,3,3,4,3,3,1,3,2,2,3,5,2
+4/6/2026 23:26:55,Sneha,Below 18,Working Professional,Sleep / avoid the situation,3,4,4,5,2,5,2,4,3,2,2,2,5,2,3,5,5,5,5,5,3,2,1,1,2,4,5,1,1,5,3
+4/6/2026 23:26:59,Rahul,25 above,others,"Distract myself (music, phone, gaming, etc.)",1,2,2,1,2,2,2,1,1,2,1,2,5,5,4,4,4,4,5,5,5,5,5,5,4,4,4,4,5,5,5
+4/6/2026 23:27:03,Priya,Below 18,others,I’m not sure,1,1,1,1,1,2,2,1,1,2,2,2,5,4,4,4,5,4,5,4,5,5,5,5,4,4,4,4,5,5,5
+4/6/2026 23:27:06,Sneha,25 above,others,keep things to myself,4,5,5,4,5,4,5,5,5,5,4,5,2,1,1,2,2,1,1,1,2,2,2,2,2,2,1,2,1,2,1
+4/6/2026 23:27:09,Sneha,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",5,5,5,4,5,4,4,4,4,4,5,4,2,1,2,2,1,2,1,1,2,2,2,1,2,1,1,2,2,2,1
+4/6/2026 23:27:13,Neha,Below 18,others,Talk to someone,4,3,3,3,4,3,4,3,4,2,2,2,2,3,2,3,3,4,3,3,3,4,4,4,2,4,3,4,4,3,4
+4/6/2026 23:27:16,Aman,21-25,Working Professional,Talk to someone,2,1,2,1,1,2,2,1,1,2,2,1,4,5,4,5,4,4,4,4,4,5,5,5,5,5,4,5,4,5,5
+4/6/2026 23:27:22,Priya,Below 18,Working Professional,Talk to someone,2,2,2,1,2,1,1,1,1,1,1,1,4,4,4,4,5,5,4,4,4,5,4,5,4,4,5,5,4,5,5
+4/6/2026 23:27:25,Arjun,18-20,others,Talk to someone,2,4,2,3,4,3,2,4,2,3,3,2,4,4,3,2,3,3,4,3,4,3,3,4,3,2,3,4,4,4,4
+4/6/2026 23:27:28,Priya,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",5,5,5,5,4,4,5,4,4,5,5,4,1,1,1,2,1,1,1,2,1,2,1,1,2,2,1,2,2,2,1
+4/6/2026 23:27:30,Priya,21-25,student,Talk to someone,3,2,3,3,4,2,3,3,4,4,2,2,2,2,4,2,4,2,3,3,4,4,3,4,3,3,3,3,2,2,3
+4/6/2026 23:27:34,Sneha,25 above,student,keep things to myself,2,2,2,2,1,1,1,1,2,1,2,2,4,4,5,5,4,4,5,4,5,5,4,5,5,4,5,5,5,5,4
+4/6/2026 23:27:37,Arjun,21-25,others,I’m not sure,5,4,2,4,2,1,2,5,3,4,5,4,4,4,3,1,2,2,4,1,1,1,1,4,2,3,5,2,4,2,1
+4/6/2026 23:27:39,Priya,Below 18,Working Professional,keep things to myself,2,4,3,2,2,2,2,3,2,4,4,3,3,3,2,4,2,3,2,2,2,3,4,3,3,4,4,3,2,3,3
+4/6/2026 23:27:42,Priya,21-25,others,keep things to myself,5,4,5,5,4,5,5,4,5,5,5,5,1,1,1,1,1,2,2,2,1,1,1,1,1,2,2,2,1,2,1
+4/6/2026 23:27:46,Priya,21-25,student,keep things to myself,2,2,1,2,1,2,1,2,1,1,2,1,4,4,4,4,4,4,4,4,5,4,4,4,4,5,4,4,5,4,5
+4/6/2026 23:27:49,Arjun,18-20,others,"Distract myself (music, phone, gaming, etc.)",4,5,5,4,5,5,5,5,5,5,4,5,2,2,1,2,1,2,1,2,2,1,2,1,1,1,2,2,1,1,1
+4/6/2026 23:27:53,Arjun,Below 18,student,"Distract myself (music, phone, gaming, etc.)",2,2,3,4,4,4,3,2,4,2,2,2,4,4,3,2,2,4,4,2,2,3,2,3,4,3,3,4,3,2,4
+4/6/2026 23:27:56,Neha,25 above,others,"Distract myself (music, phone, gaming, etc.)",3,3,3,3,2,4,3,2,2,3,4,2,4,3,3,2,3,2,4,4,2,2,3,2,3,2,3,3,3,2,2
+4/6/2026 23:27:59,Neha,21-25,Working Professional,I’m not sure,1,1,5,5,2,4,4,3,5,3,2,2,5,1,3,1,4,3,5,1,3,1,5,3,4,5,2,2,4,2,2
+4/6/2026 23:28:01,Arjun,18-20,others,keep things to myself,2,2,1,1,2,2,2,1,2,1,2,2,4,4,5,4,5,5,4,4,4,4,4,4,4,4,5,4,4,5,5
+4/6/2026 23:28:04,Rahul,18-20,others,Talk to someone,3,3,4,4,3,3,3,4,4,2,4,3,2,2,3,3,2,4,3,4,2,3,2,2,2,2,3,2,3,3,3
+4/6/2026 23:28:06,Priya,Below 18,others,Sleep / avoid the situation,3,3,5,5,4,3,3,4,4,2,3,2,4,2,1,2,1,5,5,1,4,4,4,2,1,5,4,3,2,5,5
+4/6/2026 23:28:09,Sneha,Below 18,Working Professional,I’m not sure,4,3,2,4,2,2,2,2,3,2,4,3,2,2,3,2,4,2,2,4,3,2,2,3,3,3,2,4,2,3,2
+4/6/2026 23:28:11,Sneha,25 above,others,"Distract myself (music, phone, gaming, etc.)",3,2,4,2,3,2,4,2,4,3,3,3,2,3,3,3,4,2,3,2,4,2,3,2,2,2,3,2,4,4,3
+4/6/2026 23:28:14,Priya,21-25,Working Professional,Talk to someone,5,4,4,5,5,5,4,4,4,5,5,4,1,1,2,1,2,2,1,2,2,1,2,1,1,2,1,1,2,2,2
+4/6/2026 23:28:17,Neha,25 above,student,I’m not sure,1,2,1,2,2,2,2,2,2,2,1,1,4,5,4,5,5,4,5,4,4,5,5,5,4,5,5,4,5,4,4
+4/6/2026 23:28:20,Neha,21-25,student,Talk to someone,2,5,1,3,3,4,1,5,4,1,1,2,4,1,2,1,1,1,4,2,5,5,1,5,4,5,5,3,4,4,1
+4/6/2026 23:28:23,Arjun,18-20,others,keep things to myself,3,4,4,4,3,4,3,3,2,4,4,2,2,2,4,3,3,4,2,2,3,2,2,3,4,2,4,2,2,3,2
+4/6/2026 23:28:26,Arjun,Below 18,Working Professional,Talk to someone,1,2,2,1,1,2,2,2,2,2,1,2,5,4,5,5,4,4,5,4,4,4,5,4,4,5,4,5,5,5,5
+4/6/2026 23:28:31,Rahul,18-20,Working Professional,Sleep / avoid the situation,2,4,3,3,2,2,3,2,3,2,4,3,3,4,4,4,3,2,3,4,2,3,2,2,2,3,2,3,4,4,3
+4/6/2026 23:28:34,Neha,25 above,Working Professional,keep things to myself,2,4,2,2,3,3,2,2,2,4,3,2,2,4,4,3,3,3,2,4,3,3,4,3,4,3,2,3,4,2,3
+4/6/2026 23:28:37,Arjun,18-20,Working Professional,keep things to myself,2,5,4,4,1,3,2,4,5,2,3,4,3,4,2,5,5,4,2,2,5,1,3,4,4,3,1,3,1,4,3
+4/6/2026 23:28:39,Arjun,21-25,student,Talk to someone,5,4,4,5,5,4,4,4,5,5,4,5,1,2,2,1,2,1,2,2,2,1,1,2,2,2,1,2,2,2,2
+4/6/2026 23:28:42,Priya,21-25,student,Sleep / avoid the situation,2,1,3,5,4,5,2,3,2,5,1,3,4,5,2,2,3,1,1,2,1,3,5,4,4,4,1,3,1,1,3
+4/6/2026 23:28:45,Aman,18-20,student,Sleep / avoid the situation,2,2,1,1,2,2,2,2,2,2,1,2,4,5,5,4,4,4,4,5,4,4,5,5,5,4,5,4,5,4,4
+4/6/2026 23:28:48,Sneha,25 above,others,"Distract myself (music, phone, gaming, etc.)",3,2,2,2,3,2,4,4,3,3,3,3,3,2,4,4,4,4,2,3,4,2,3,3,2,3,4,3,2,2,3
+4/6/2026 23:28:51,Aman,18-20,others,I’m not sure,4,4,4,4,4,5,4,4,4,4,5,5,2,2,1,2,2,2,1,1,1,1,1,2,2,1,1,1,2,1,1
+4/6/2026 23:28:54,Rahul,Below 18,student,Sleep / avoid the situation,4,5,4,4,4,5,4,5,4,5,5,5,2,2,1,1,1,1,1,1,2,2,2,1,2,1,1,1,2,2,1
+4/6/2026 23:28:57,Rahul,18-20,student,"Distract myself (music, phone, gaming, etc.)",2,4,4,2,2,4,3,4,4,3,4,4,4,3,3,3,4,4,4,4,3,2,3,4,3,4,4,4,2,4,3
+4/6/2026 23:29:01,Rahul,18-20,student,keep things to myself,5,5,4,4,4,5,4,5,4,4,5,5,2,1,1,1,2,2,1,2,1,2,1,1,1,2,2,2,2,2,1
+4/6/2026 23:29:04,Rahul,25 above,Working Professional,keep things to myself,2,1,1,1,2,2,1,2,2,1,1,1,5,4,5,5,4,5,5,5,5,4,4,5,5,5,5,4,4,5,5
+4/6/2026 23:29:07,Neha,25 above,student,Talk to someone,1,1,1,1,2,2,2,1,2,1,2,1,5,4,5,5,5,5,5,5,5,4,5,4,5,4,5,4,5,4,5
+4/6/2026 23:29:09,Sneha,18-20,others,"Distract myself (music, phone, gaming, etc.)",2,4,3,4,2,4,2,4,4,3,4,2,3,3,2,4,3,4,2,4,4,3,2,2,4,3,4,4,4,2,4
+4/6/2026 23:29:12,Arjun,21-25,Working Professional,keep things to myself,4,5,1,2,4,5,5,3,4,1,5,2,4,2,3,4,5,1,4,1,5,5,3,1,4,5,1,2,2,4,2
+4/6/2026 23:29:15,Priya,25 above,others,I’m not sure,1,1,1,1,2,2,1,1,1,2,2,2,4,4,4,4,5,4,5,4,4,5,5,4,5,5,4,4,4,5,5
+4/6/2026 23:29:18,Neha,21-25,Working Professional,I’m not sure,2,1,2,1,2,2,1,1,2,1,1,1,5,4,5,5,5,4,4,4,5,4,4,5,4,5,5,5,5,5,5
+4/6/2026 23:29:20,Rahul,21-25,student,Talk to someone,2,1,1,1,2,1,2,1,2,2,2,2,5,4,5,4,4,5,5,4,5,5,4,5,4,5,4,5,4,4,5
+4/6/2026 23:29:24,Rahul,25 above,student,Sleep / avoid the situation,2,2,1,2,2,2,1,2,1,1,2,2,5,5,5,4,4,5,5,5,4,5,4,4,4,4,4,4,5,4,4
+4/6/2026 23:29:27,Rahul,25 above,Working Professional,keep things to myself,4,3,2,4,4,2,2,4,2,2,2,4,2,2,4,2,2,4,2,4,3,3,2,2,3,4,2,3,4,2,4
+4/6/2026 23:29:29,Aman,18-20,others,I’m not sure,5,1,4,4,3,4,4,2,3,4,2,2,5,1,1,4,3,5,5,2,4,3,1,5,1,5,1,4,3,3,4
+4/6/2026 23:29:32,Rahul,Below 18,Working Professional,"Distract myself (music, phone, gaming, etc.)",1,2,2,2,2,1,2,1,1,2,2,1,5,5,4,5,5,5,5,5,5,4,5,4,5,4,4,4,5,5,5
+4/6/2026 23:29:34,Sneha,Below 18,Working Professional,Sleep / avoid the situation,5,4,4,4,4,5,4,5,5,4,4,5,2,2,2,2,1,2,1,2,1,1,1,2,2,1,2,1,1,1,2
+4/6/2026 23:29:37,Arjun,18-20,student,Sleep / avoid the situation,4,4,5,5,5,5,5,4,5,4,4,4,2,2,1,1,1,1,2,1,1,1,2,1,2,1,1,1,2,1,2
+4/6/2026 23:29:40,Arjun,18-20,Working Professional,keep things to myself,2,4,4,2,4,2,4,3,4,3,3,4,2,4,2,3,3,2,2,4,3,3,4,2,3,3,2,3,4,3,2
+4/6/2026 23:29:43,Aman,18-20,student,Sleep / avoid the situation,4,3,3,2,2,4,4,3,4,3,2,4,4,2,4,2,2,2,4,4,4,3,2,4,2,3,3,4,3,3,3
+4/6/2026 23:29:46,Rahul,21-25,others,"Distract myself (music, phone, gaming, etc.)",2,2,1,1,1,2,1,1,1,2,1,2,5,4,4,4,5,5,5,4,4,5,5,4,5,4,5,5,5,4,5
+4/6/2026 23:29:49,Arjun,Below 18,student,"Distract myself (music, phone, gaming, etc.)",4,5,3,4,3,3,5,1,5,1,5,2,5,2,1,5,5,1,5,4,5,3,2,4,1,2,1,1,1,4,2
+4/6/2026 23:29:51,Aman,25 above,others,I’m not sure,4,5,5,4,4,5,5,5,4,5,5,5,1,2,1,1,2,2,1,2,2,1,1,1,2,2,2,1,2,1,2
+4/6/2026 23:29:54,Rahul,21-25,others,"Distract myself (music, phone, gaming, etc.)",5,3,4,1,3,5,2,3,3,2,3,1,4,5,3,2,4,2,4,5,5,2,2,2,1,4,4,2,2,1,3
+4/6/2026 23:29:57,Rahul,18-20,student,I’m not sure,3,3,2,4,3,3,2,1,3,1,4,4,5,3,4,4,5,1,2,4,2,5,1,3,4,4,2,3,1,3,4
+4/6/2026 23:30:00,Aman,Below 18,others,keep things to myself,1,1,1,2,2,1,1,1,2,2,2,2,4,5,5,5,4,5,4,5,5,5,4,4,5,5,4,5,5,5,5
+4/6/2026 23:30:03,Sneha,21-25,others,Sleep / avoid the situation,4,4,4,4,4,4,4,5,5,5,4,4,1,2,2,1,1,1,1,2,2,2,1,2,2,1,1,2,2,2,2
+4/6/2026 23:30:06,Sneha,Below 18,student,I’m not sure,4,4,4,4,5,5,4,5,5,4,4,5,1,2,2,2,1,2,1,1,2,1,1,2,1,2,1,1,1,2,1
+4/6/2026 23:30:08,Priya,Below 18,student,I’m not sure,3,4,1,2,2,3,5,1,4,3,2,5,5,5,2,1,1,5,5,4,5,3,5,4,3,5,1,2,4,2,5
+4/6/2026 23:30:11,Priya,18-20,others,I’m not sure,2,1,1,1,2,1,1,2,2,2,1,1,5,5,4,5,5,4,5,4,5,5,4,5,4,5,4,5,4,5,4
+4/6/2026 23:30:13,Neha,Below 18,student,I’m not sure,4,2,3,2,2,3,3,4,4,3,3,3,3,2,4,4,4,4,2,4,4,2,2,4,3,3,2,2,4,3,2
+4/6/2026 23:30:16,Neha,18-20,Working Professional,keep things to myself,2,4,4,4,2,2,2,4,3,3,3,4,3,4,3,3,4,2,4,4,2,4,2,2,3,3,3,3,4,2,4
+4/6/2026 23:30:19,Sneha,25 above,student,I’m not sure,3,3,3,3,4,4,3,4,3,3,3,3,4,3,4,3,2,2,3,2,2,2,3,4,4,2,2,4,3,2,4
+4/6/2026 23:30:22,Arjun,Below 18,student,Sleep / avoid the situation,4,3,2,3,5,2,3,2,1,4,3,5,5,5,4,2,2,2,2,4,2,4,5,1,4,1,5,2,1,4,3
+4/6/2026 23:30:26,Priya,21-25,student,I’m not sure,1,1,1,1,1,2,2,2,1,1,1,1,5,4,5,5,5,5,5,4,5,4,4,5,5,5,4,4,4,4,4
+4/6/2026 23:30:29,Sneha,Below 18,student,Talk to someone,2,1,1,2,2,1,2,1,1,1,1,1,5,5,5,4,5,5,4,5,5,5,5,4,5,4,4,5,4,5,5
+4/6/2026 23:30:33,Neha,21-25,Working Professional,I’m not sure,5,4,4,5,5,5,5,4,5,5,5,5,1,1,1,2,1,1,1,1,1,1,2,1,1,2,2,2,2,1,2
+4/6/2026 23:30:35,Aman,Below 18,student,keep things to myself,1,1,4,1,1,2,4,3,4,1,5,3,4,4,2,5,1,3,4,5,4,4,5,3,4,1,5,1,3,5,5
+4/6/2026 23:30:39,Neha,25 above,student,keep things to myself,4,4,5,4,5,5,4,4,4,4,5,5,1,2,1,2,2,2,1,1,2,2,2,2,2,1,2,2,2,1,1
+4/6/2026 23:30:43,Rahul,Below 18,Working Professional,Talk to someone,3,2,3,3,4,3,3,4,4,3,4,4,2,4,3,2,2,4,3,2,3,3,3,2,3,4,2,2,2,2,2
+4/6/2026 23:30:46,Aman,18-20,Working Professional,keep things to myself,1,3,2,2,4,5,5,1,2,5,3,4,1,1,1,3,1,4,4,4,1,4,1,5,2,5,4,1,5,5,1
+4/7/2026 0:10:19,Sneha,25 above,others,keep things to myself,4,4,5,5,4,5,5,5,5,5,5,5,2,2,2,2,2,2,2,2,2,2,1,2,1,1,1,2,2,2,1
+4/7/2026 0:10:23,Aman,Below 18,Working Professional,I’m not sure,2,2,4,3,4,3,3,2,4,3,3,2,4,4,2,4,3,3,2,2,2,4,2,3,3,4,2,3,2,3,2
+4/7/2026 0:10:26,Arjun,21-25,student,"Distract myself (music, phone, gaming, etc.)",3,2,3,4,3,2,3,3,2,3,2,3,4,2,2,3,3,2,2,2,4,3,2,4,2,2,4,3,2,4,3
+4/7/2026 0:10:29,Neha,21-25,others,keep things to myself,1,2,2,2,1,2,2,1,1,1,2,1,5,5,5,4,4,4,4,5,4,5,4,5,5,5,4,4,5,4,4
+4/7/2026 0:10:32,Arjun,18-20,Working Professional,"Distract myself (music, phone, gaming, etc.)",3,3,4,4,3,3,2,3,3,4,2,3,4,4,4,2,2,3,3,2,3,2,3,3,2,3,3,2,2,4,3
+4/7/2026 0:10:37,Aman,21-25,others,"Distract myself (music, phone, gaming, etc.)",2,2,2,3,3,3,2,4,2,3,2,2,4,2,2,2,4,4,2,2,2,2,4,3,2,2,2,4,4,2,2
+4/7/2026 0:10:42,Priya,21-25,student,Sleep / avoid the situation,5,5,5,4,5,4,4,4,5,4,5,4,1,2,1,1,2,2,1,1,2,1,1,2,1,1,2,2,1,2,1
+4/7/2026 0:10:45,Arjun,21-25,Working Professional,Talk to someone,4,3,2,2,2,3,2,3,2,2,3,2,4,2,4,4,3,2,2,2,3,4,3,3,2,3,2,2,4,3,3
+4/7/2026 0:10:48,Aman,Below 18,student,Sleep / avoid the situation,4,4,5,4,4,5,4,4,4,4,4,5,1,2,2,1,2,2,2,1,1,1,1,2,1,2,2,2,2,1,1
+4/7/2026 0:10:52,Aman,18-20,others,Talk to someone,4,4,4,2,4,4,2,4,4,2,2,4,3,4,2,3,2,3,2,3,3,2,4,4,3,2,2,4,4,3,4
+4/7/2026 0:10:55,Rahul,Below 18,Working Professional,Talk to someone,2,3,2,2,2,4,4,2,4,4,4,3,3,4,4,3,3,4,2,3,3,2,4,4,2,3,2,4,3,2,4
+4/7/2026 0:10:58,Neha,21-25,student,keep things to myself,5,4,4,5,5,4,5,4,4,5,4,5,2,2,2,1,2,1,1,1,2,1,2,2,2,1,2,1,2,1,1
+4/7/2026 0:11:01,Arjun,25 above,others,keep things to myself,1,2,2,1,1,1,2,1,1,1,1,1,4,4,4,4,4,5,4,5,5,4,4,4,4,4,4,4,5,4,4
+4/7/2026 0:11:06,Neha,Below 18,student,Sleep / avoid the situation,4,4,5,4,4,4,4,4,5,5,4,4,2,1,2,1,1,2,2,1,2,1,1,1,1,1,1,2,1,2,2
+4/7/2026 0:11:09,Sneha,25 above,others,"Distract myself (music, phone, gaming, etc.)",4,3,3,3,2,4,3,2,2,2,4,4,2,2,3,4,3,3,4,3,2,3,4,3,3,3,2,4,2,3,3
+4/7/2026 0:11:12,Priya,18-20,Working Professional,I’m not sure,2,3,4,2,3,2,2,2,3,3,2,2,4,2,2,4,3,3,2,3,4,4,4,3,3,2,3,2,2,2,4
+4/7/2026 0:11:15,Priya,25 above,others,Talk to someone,1,4,1,1,5,4,4,2,1,1,1,4,4,2,1,5,3,2,2,3,1,3,3,4,1,2,4,3,2,5,1
+4/7/2026 0:11:19,Arjun,Below 18,Working Professional,Sleep / avoid the situation,4,4,4,5,4,5,5,5,5,4,5,5,1,1,2,1,1,2,1,1,2,2,1,1,2,2,2,1,1,1,2
