@@ -1,0 +1,2 @@
+src/backend/model/*.pkl filter=lfs diff=lfs merge=lfs -text
+src/backend/model/*.joblib filter=lfs diff=lfs merge=lfs -text
