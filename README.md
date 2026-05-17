@@ -1,5 +1,7 @@
 # MoodMate
 
+> Hybrid AI + ML emotional analytics platform built with React, FastAPI, Gemini, and Scikit-learn.
+
 MoodMate is a full-stack emotion-aware chat application built with React and FastAPI. It combines:
 
 - an LLM layer for supportive conversation
@@ -8,6 +10,28 @@ MoodMate is a full-stack emotion-aware chat application built with React and Fas
 - persistent storage for message and emotion history
 
 The project is designed as a portfolio-quality applied ML system rather than a simple chatbot demo.
+
+## Screenshots
+
+![Dashboard](screenshots/dashboard.png)
+
+## System Architecture
+
+`	ext
+User Input
+    ↓
+React Frontend
+    ↓
+FastAPI Backend
+    ↓
+Gemini API (LLM)
+    ↓
+Feature Extraction (q1–q30)
+    ↓
+Emotion ML Model
+    ↓
+Emotion Analytics + MySQL Storage
+`
 
 ## What The System Does
 
@@ -66,9 +90,9 @@ Weakest predicted emotions by validation `R^2`:
 
 Model artifacts live in:
 
-- `src/backend/model/emotion_model.pkl`
-- `src/backend/model/emotion_model_bundle.joblib`
-- `src/backend/model/emotion_model_metrics.json`
+- `backend/model/emotion_model.pkl`
+- `backend/model/emotion_model_bundle.joblib`
+- `backend/model/emotion_model_metrics.json`
 
 ## Project Structure
 
@@ -101,7 +125,7 @@ emotion-chat/
 ### 1. Frontend
 
 ```powershell
-cd D:\MOODMATE\emotion-chat
+cd frontend
 npm install
 npm start
 ```
@@ -111,7 +135,7 @@ npm start
 Install Python dependencies:
 
 ```powershell
-cd D:\MOODMATE\emotion-chat\src\backend
+cd backend
 pip install -r requirements.txt
 ```
 
@@ -167,7 +191,7 @@ Each `/chat` response also returns a diagnostics payload with:
 To retrain the model:
 
 ```powershell
-cd D:\MOODMATE\emotion-chat\src\backend\model
+cd backend/model
 python train_model.py
 ```
 
@@ -183,12 +207,12 @@ This will regenerate:
 To generate plots for the cleaned dataset:
 
 ```powershell
-python D:\MOODMATE\plots.py
+python scripts/plots.py
 ```
 
 Plots are saved to:
 
-- `D:\MOODMATE\plots_output`
+- `D:\MOODMATE\analytics_output`
 
 ## Notes On Large Files
 
