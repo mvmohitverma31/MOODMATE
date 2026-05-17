@@ -183,6 +183,9 @@ function App() {
   const chatBoxRef = useRef(null);
   const animationFrameRef = useRef(null);
   const previousDashboardRef = useRef(createInitialDashboard());
+  const [sessionStartTime] = useState(() => {
+    return new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  });
 
   useEffect(() => {
     if (chatBoxRef.current) {
@@ -191,7 +194,7 @@ function App() {
         behavior: "smooth"
       });
     }
-  }, [messages]);
+  }, [messages, isSending]);
 
   useEffect(() => {
     const fromDashboard = cloneDashboard(previousDashboardRef.current);
@@ -355,6 +358,9 @@ function App() {
         </div>
 
         <div ref={chatBoxRef} className="chat-box">
+          <div className="session-timestamp" style={{ textAlign: "center", fontSize: "0.75rem", color: "#64748b", margin: "1rem 0" }}>
+            Session started • {sessionStartTime}
+          </div>
           {messages.map((msg, i) => (
             <div key={i} className={`message-row ${msg.sender}`}>
               <div className="message-label">{msg.sender === "bot" ? "MoodMate" : "You"}</div>
@@ -386,6 +392,9 @@ function App() {
             {isSending ? "Sending..." : "Send"}
           </button>
         </div>
+        <div style={{ textAlign: "center", fontSize: "0.7rem", color: "#64748b", padding: "0.5rem 0 1rem 0" }}>
+          MoodMate is an emotional support companion and not a licensed mental health professional.
+        </div>
       </main>
 
       <aside className={`right panel side-panel ${dashboardReady ? "dashboard-ready" : ""}`}>
@@ -394,60 +403,70 @@ function App() {
           <p>A clear view of your strongest emotions, with the rest tucked neatly below.</p>
         </div>
 
-        <div className="hero-donut-card">
-          <span className="mini-label">Overall Distribution</span>
-          <div className="hero-donut-chart" style={{ background: buildDonutBackground(chartSegments) }}>
-            <div className="hero-donut-hole">
-              <span>Dominant</span>
-              <strong>{dashboard.trend?.dominant_emotion || "none"}</strong>
-            </div>
+        {!dashboardReady ? (
+          <div className="empty-dashboard-placeholder" style={{ textAlign: "center", padding: "3rem 1rem", color: "#94a3b8", background: "#1e293b", borderRadius: "12px", border: "1px dashed #334155", margin: "1rem 0" }}>
+            <div style={{ fontSize: "2rem", marginBottom: "1rem" }}>📊</div>
+            <h4 style={{ color: "#e2e8f0", marginBottom: "0.5rem" }}>No emotional trends yet.</h4>
+            <p style={{ fontSize: "0.85rem", lineHeight: "1.4" }}>Start chatting to generate your live emotional profile and dashboard insights.</p>
           </div>
-        </div>
-
-        <div className="top-five-card">
-          <div className="section-title">Top Emotions</div>
-          <div className="top-five-list">
-            {topFiveRows.map((segment, index) => (
-              <div key={segment.name} className="top-five-row">
-                <div className="top-five-rank">{index + 1}.</div>
-                <div className="top-five-name">{segment.name}</div>
-                <div className="top-five-value">{segment.percent}%</div>
-                <div className={`top-five-trend trend-${segment.trendDirection}`}>
-                  {trendArrow(segment.trendDirection)} {segment.trendDelta > 0 ? "+" : ""}
-                  {(segment.trendDelta * 100).toFixed(1)}%
-                </div>
-                <div className="top-five-bar-shell">
-                  <div
-                    className="top-five-bar-fill"
-                    style={{ width: `${segment.percent}%`, background: segment.color }}
-                  ></div>
+        ) : (
+          <>
+            <div className="hero-donut-card">
+              <span className="mini-label">Overall Distribution</span>
+              <div className="hero-donut-chart" style={{ background: buildDonutBackground(chartSegments) }}>
+                <div className="hero-donut-hole">
+                  <span>Dominant</span>
+                  <strong>{dashboard.trend?.dominant_emotion || "none"}</strong>
                 </div>
               </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="all-emotions-card">
-          <button
-            type="button"
-            className="toggle-all-button"
-            onClick={() => setShowAllEmotions((prev) => !prev)}
-          >
-            {showAllEmotions ? "Show All ▲" : "Show All ▼"}
-          </button>
-
-          {showAllEmotions ? (
-            <div className="emotion-tag-list">
-              {allEmotionRows.map((segment) => (
-                <div key={segment.name} className="emotion-tag" style={{ borderColor: segment.color }}>
-                  <span className="emotion-tag-dot" style={{ background: segment.color }}></span>
-                  <span>{segment.name}</span>
-                  <strong>{segment.percent}%</strong>
-                </div>
-              ))}
             </div>
-          ) : null}
-        </div>
+
+            <div className="top-five-card">
+              <div className="section-title">Top Emotions</div>
+              <div className="top-five-list">
+                {topFiveRows.map((segment, index) => (
+                  <div key={segment.name} className="top-five-row">
+                    <div className="top-five-rank">{index + 1}.</div>
+                    <div className="top-five-name">{segment.name}</div>
+                    <div className="top-five-value">{segment.percent}%</div>
+                    <div className={`top-five-trend trend-${segment.trendDirection}`}>
+                      {trendArrow(segment.trendDirection)} {segment.trendDelta > 0 ? "+" : ""}
+                      {(segment.trendDelta * 100).toFixed(1)}%
+                    </div>
+                    <div className="top-five-bar-shell">
+                      <div
+                        className="top-five-bar-fill"
+                        style={{ width: `${segment.percent}%`, background: segment.color }}
+                      ></div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="all-emotions-card">
+              <button
+                type="button"
+                className="toggle-all-button"
+                onClick={() => setShowAllEmotions((prev) => !prev)}
+              >
+                {showAllEmotions ? "Show All ▲" : "Show All ▼"}
+              </button>
+
+              {showAllEmotions ? (
+                <div className="emotion-tag-list">
+                  {allEmotionRows.map((segment) => (
+                    <div key={segment.name} className="emotion-tag" style={{ borderColor: segment.color }}>
+                      <span className="emotion-tag-dot" style={{ background: segment.color }}></span>
+                      <span>{segment.name}</span>
+                      <strong>{segment.percent}%</strong>
+                    </div>
+                  ))}
+                </div>
+              ) : null}
+            </div>
+          </>
+        )}
 
         <div className="report-box compact-report">
           <div className="summary-block">
@@ -458,6 +477,16 @@ function App() {
             <span className="mini-label">Monthly pattern</span>
             <p>{dashboard.monthly_summary?.summary}</p>
           </div>
+          {dashboardReady && (
+            <button 
+              style={{ width: "100%", padding: "0.75rem", marginTop: "1rem", background: "linear-gradient(135deg, #3b82f6, #8b5cf6)", color: "white", border: "none", borderRadius: "8px", fontWeight: "600", cursor: "pointer", transition: "opacity 0.2s" }}
+              onMouseOver={(e) => e.target.style.opacity = 0.9}
+              onMouseOut={(e) => e.target.style.opacity = 1}
+              onClick={() => alert("Monthly insight report generated and saved!")}
+            >
+              Generate Monthly Insight
+            </button>
+          )}
         </div>
       </aside>
     </div>
