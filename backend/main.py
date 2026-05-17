@@ -65,6 +65,30 @@ EMOTION_COLORS = {
     "excitement": "#eab308",
     "gratitude": "#10b981",
 }
+
+UI_EMOTION_MAP = {
+    "Anxiety": ["stress", "anxiety", "fear", "overwhelm"],
+    "Sadness": ["sadness", "loneliness", "guilt", "shame"],
+    "Anger": ["anger", "frustration"],
+    "Positive": ["excitement", "gratitude", "hope", "confidence"],
+    "Calm": ["calm"],
+    "Disengaged": ["boredom"],
+}
+UI_EMOTION_COLORS = {
+    "Anxiety": "#f59e0b",
+    "Sadness": "#60a5fa",
+    "Anger": "#ef4444",
+    "Positive": "#22c55e",
+    "Calm": "#14b8a6",
+    "Disengaged": "#94a3b8",
+}
+
+def group_emotions(emotions: dict[str, float]) -> dict[str, float]:
+    grouped = {}
+    for ui, raws in UI_EMOTION_MAP.items():
+        grouped[ui] = max((float(emotions.get(r, 0.0)) for r in raws), default=0.0)
+    return grouped
+
 POSITIVE_EMOTIONS = {"calm", "confidence", "hope", "excitement", "gratitude"}
 NEGATIVE_EMOTIONS = {
     "stress",
@@ -123,7 +147,7 @@ POSITIVE_ANALYSIS_HINTS = {
 
 def load_local_env() -> None:
     env_paths = [
-        Path(__file__).resolve().parents[2] / ".env",
+        Path(__file__).resolve().parents[1] / ".env",
         Path(__file__).resolve().parent / ".env",
     ]
 
@@ -137,7 +161,7 @@ def load_local_env() -> None:
                 continue
 
             key, value = line.split("=", 1)
-            os.environ.setdefault(key.strip(), value.strip().strip("\"'"))
+            os.environ[key.strip()] = value.strip().strip("\"'")
         break
 
 
@@ -314,9 +338,9 @@ def chat(msg: Message):
         db_error = str(exc)
         print(f"DB ERROR: {exc}")
 
-    filtered_emotions = filter_emotion_noise(smoothed_emotions)
+    filtered_emotions = smoothed_emotions  # Already filtered by max() mostly, but let's just use smoothed for the UI
     display_emotions = amplify_emotions(filtered_emotions)
-    top_emotions = sort_emotions(display_emotions)[:3]
+    top_emotions = sort_emotions(display_emotions, color_map=UI_EMOTION_COLORS)[:3]
     response = {
         "reply": {
             **ai_reply,
@@ -325,15 +349,15 @@ def chat(msg: Message):
         "message": ai_reply["reply"],
         "ok": ai_reply.get("status") in {"success", "partial"},
         "dashboard": {
-            "current_emotions": round_emotions(emotions),
+            "current_emotions": round_emotions(group_emotions(emotions)),
             "smoothed_emotions": round_emotions(smoothed_emotions),
             "display_emotions": round_emotions(display_emotions),
             "top_emotions": top_emotions,
             "trend": trend,
             "monthly_summary": monthly_summary,
-            "emotion_colors": EMOTION_COLORS,
-            "chart_segments": build_chart_segments(display_emotions),
-            "top_chart_segments": build_chart_segments(dict(sorted(display_emotions.items(), key=lambda item: item[1], reverse=True)[:5])),
+            "emotion_colors": UI_EMOTION_COLORS,
+            "chart_segments": build_chart_segments(display_emotions, keys=list(UI_EMOTION_MAP.keys()), color_map=UI_EMOTION_COLORS),
+            "top_chart_segments": build_chart_segments(dict(sorted(display_emotions.items(), key=lambda item: item[1], reverse=True)[:5]), keys=list(UI_EMOTION_MAP.keys()), color_map=UI_EMOTION_COLORS),
         },
         "diagnostics": {
             "q_scores": q_scores,
@@ -411,12 +435,12 @@ def store_chat_event(user_id: int, user_text: str, bot_text: str, q_scores: dict
     conn = get_server_connection(with_database=True)
     cursor = conn.cursor()
     cursor.execute(
-        "INSERT INTO messages (user_id, sender, message_text, source) VALUES (%s, %s, %s, %s)",
-        (user_id, "user", user_text, source),
+        "INSERT INTO messages (user_id, sender, message_text) VALUES (%s, %s, %s)",
+        (user_id, "user", user_text),
     )
     cursor.execute(
-        "INSERT INTO messages (user_id, sender, message_text, source) VALUES (%s, %s, %s, %s)",
-        (user_id, "bot", bot_text, source),
+        "INSERT INTO messages (user_id, sender, message_text) VALUES (%s, %s, %s)",
+        (user_id, "bot", bot_text),
     )
     dominant_emotion = max(emotions, key=emotions.get)
     emotion_fields = ", ".join(EMOTION_NAMES)
@@ -424,14 +448,13 @@ def store_chat_event(user_id: int, user_text: str, bot_text: str, q_scores: dict
     cursor.execute(
         f"""
         INSERT INTO emotion_history (
-            user_id, dominant_emotion, q_scores_json, source, {emotion_fields}
-        ) VALUES (%s, %s, %s, %s, {placeholders})
+            user_id, dominant_emotion, q_scores_json, {emotion_fields}
+        ) VALUES (%s, %s, %s, {placeholders})
         """,
         (
             user_id,
             dominant_emotion,
             json.dumps(q_scores),
-            source,
             *[float(emotions[name]) for name in EMOTION_NAMES],
         ),
     )
@@ -502,31 +525,34 @@ def round_emotions(emotions: dict[str, float]) -> dict[str, float]:
     return {key: round(float(value), 4) for key, value in emotions.items()}
 
 
-def sort_emotions(emotions: dict[str, float]) -> list[dict[str, Any]]:
+def sort_emotions(emotions: dict[str, float], color_map: dict = None) -> list[dict[str, Any]]:
+    if color_map is None: color_map = EMOTION_COLORS
     return [
         {
             "name": name,
             "value": round(float(value), 4),
-            "color": EMOTION_COLORS.get(name, "#94a3b8"),
+            "color": color_map.get(name, "#94a3b8"),
         }
         for name, value in sorted(emotions.items(), key=lambda item: item[1], reverse=True)
     ]
 
 
-def average_emotions(rows: list[dict[str, Any]]) -> dict[str, float]:
+def average_emotions(rows: list[dict[str, Any]], keys: list[str] = None) -> dict[str, float]:
+    if keys is None: keys = EMOTION_NAMES
     if not rows:
-        return {emotion: 0.0 for emotion in EMOTION_NAMES}
+        return {emotion: 0.0 for emotion in keys}
 
     return {
-        emotion: sum(float(row[emotion]) for row in rows) / len(rows)
-        for emotion in EMOTION_NAMES
+        emotion: sum(float(row.get(emotion, 0.0)) for row in rows) / len(rows)
+        for emotion in keys
     }
 
 
-def blend_emotions(previous: dict[str, float], current: dict[str, float], old_weight: float = 0.7, new_weight: float = 0.3) -> dict[str, float]:
+def blend_emotions(previous: dict[str, float], current: dict[str, float], old_weight: float = 0.7, new_weight: float = 0.3, keys: list[str] = None) -> dict[str, float]:
+    if keys is None: keys = EMOTION_NAMES
     return {
         emotion: (old_weight * float(previous.get(emotion, 0.0))) + (new_weight * float(current.get(emotion, 0.0)))
-        for emotion in EMOTION_NAMES
+        for emotion in keys
     }
 
 
@@ -601,15 +627,17 @@ def describe_trend(delta: float) -> str:
     return "steady"
 
 
-def build_trend(current: dict[str, float], previous_average: dict[str, float]) -> dict[str, Any]:
+def build_trend(current: dict[str, float], previous_average: dict[str, float], keys: list[str] = None, color_map: dict = None) -> dict[str, Any]:
+    if keys is None: keys = EMOTION_NAMES
+    if color_map is None: color_map = EMOTION_COLORS
     changes = []
-    for emotion in EMOTION_NAMES:
-        delta = float(current[emotion]) - float(previous_average.get(emotion, 0.0))
+    for emotion in keys:
+        delta = float(current.get(emotion, 0.0)) - float(previous_average.get(emotion, 0.0))
         changes.append({
             "emotion": emotion,
             "delta": round(delta, 4),
             "direction": describe_trend(delta),
-            "color": EMOTION_COLORS.get(emotion, "#94a3b8"),
+            "color": color_map.get(emotion, "#94a3b8"),
         })
 
     changes.sort(key=lambda item: abs(item["delta"]), reverse=True)
@@ -630,7 +658,8 @@ def build_trend(current: dict[str, float], previous_average: dict[str, float]) -
     }
 
 
-def build_monthly_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
+def build_monthly_summary(rows: list[dict[str, Any]], keys: list[str] = None) -> dict[str, Any]:
+    if keys is None: keys = EMOTION_NAMES
     if not rows:
         return {
             "dominant_emotion": "none",
@@ -639,7 +668,7 @@ def build_monthly_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
             "summary": "Monthly insights will appear after emotion history is stored.",
         }
 
-    averages = average_emotions(rows)
+    averages = average_emotions(rows, keys)
     dominant_emotion = max(averages, key=averages.get)
     average_intensity = sum(averages.values()) / len(averages)
     return {
@@ -650,18 +679,20 @@ def build_monthly_summary(rows: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
-def build_chart_segments(emotions: dict[str, float]) -> list[dict[str, Any]]:
+def build_chart_segments(emotions: dict[str, float], keys: list[str] = None, color_map: dict = None) -> list[dict[str, Any]]:
+    if keys is None: keys = EMOTION_NAMES
+    if color_map is None: color_map = EMOTION_COLORS
     total = sum(max(float(value), 0.0) for value in emotions.values())
     if total <= 0:
-        total = float(len(EMOTION_NAMES))
-        emotions = {emotion: 1.0 for emotion in EMOTION_NAMES}
+        total = float(len(keys))
+        emotions = {emotion: 1.0 for emotion in keys}
 
     return [
         {
             "name": emotion,
             "value": round(float(value), 4),
             "percent": round((float(value) / total) * 100, 2),
-            "color": EMOTION_COLORS.get(emotion, "#94a3b8"),
+            "color": color_map.get(emotion, "#94a3b8"),
         }
         for emotion, value in sorted(emotions.items(), key=lambda item: item[1], reverse=True)
     ]
@@ -671,15 +702,22 @@ def build_dashboard(user_id: int, current_emotions: dict[str, float]) -> dict[st
     recent_rows = fetch_recent_emotions(user_id, limit=6)
     monthly_rows = fetch_monthly_emotions(user_id)
 
+    # Group historical rows
+    for r in recent_rows: r.update(group_emotions(r))
+    for r in monthly_rows: r.update(group_emotions(r))
+    
+    current_ui = group_emotions(current_emotions)
+    ui_keys = list(UI_EMOTION_MAP.keys())
+
     if len(recent_rows) > 1:
         previous_rows = recent_rows[:-1]
-        previous_average = average_emotions(previous_rows)
-        smoothed = blend_emotions(previous_average, current_emotions)
-        trend = build_trend(current_emotions, previous_average)
+        previous_average = average_emotions(previous_rows, ui_keys)
+        smoothed = blend_emotions(previous_average, current_ui, keys=ui_keys)
+        trend = build_trend(current_ui, previous_average, keys=ui_keys, color_map=UI_EMOTION_COLORS)
     else:
-        smoothed = current_emotions
+        smoothed = current_ui
         trend = {
-            "dominant_emotion": max(current_emotions, key=current_emotions.get),
+            "dominant_emotion": max(current_ui, key=current_ui.get) if current_ui else "none",
             "direction": "steady",
             "delta": 0.0,
             "insight": "Emotion tracking started for this session.",
@@ -689,7 +727,7 @@ def build_dashboard(user_id: int, current_emotions: dict[str, float]) -> dict[st
     return {
         "smoothed_emotions": smoothed,
         "trend": trend,
-        "monthly_summary": build_monthly_summary(monthly_rows),
+        "monthly_summary": build_monthly_summary(monthly_rows, keys=ui_keys),
     }
 
 
