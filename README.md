@@ -4,6 +4,12 @@
 
 MoodMate is a full-stack, emotion-aware chat application designed as a sophisticated, engineering-grade applied ML system. It seamlessly combines an LLM conversational layer with a survey-aligned machine learning pipeline to infer deep emotional states and track them over time.
 
+## 📸 Screenshots
+
+![Landing Chat Interface](screenshots/landing.png)
+![Live Emotion Dashboard](screenshots/dashbord.png)
+![Emotional Progression](screenshots/emotion_changing.png)
+
 ## 🚀 Key Features
 
 - **Conversational Intelligence**: Uses Google's high-speed `gemini-2.5-flash-lite` to provide warm, emotionally intelligent, context-aware responses.
