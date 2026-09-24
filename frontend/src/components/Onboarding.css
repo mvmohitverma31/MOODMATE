@@ -1,0 +1,128 @@
+.onboarding-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg);
+  background-image: radial-gradient(circle at 50% 35%, rgba(45, 212, 191, 0.08), transparent 70%);
+}
+
+.onboarding-content {
+  max-width: 580px;
+  text-align: center;
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: var(--space-4);
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.brand-mark-orb {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-md);
+  background: var(--color-accent-subtle);
+  border: 1px solid rgba(45, 212, 191, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-accent);
+}
+
+.brand-mark-text {
+  color: var(--color-text-primary);
+}
+
+.brand-mark-accent {
+  color: var(--color-accent);
+}
+
+.onboarding-headline {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-3);
+}
+
+.onboarding-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 0.98rem;
+  line-height: 1.6;
+  margin-bottom: var(--space-5);
+  max-width: 480px;
+}
+
+.onboarding-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.name-input {
+  width: 100%;
+  max-width: 380px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-primary);
+  text-align: center;
+  padding: 14px 20px;
+  font-size: 1.1rem;
+  font-family: var(--font-sans);
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+.name-input:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 1px rgba(45, 212, 191, 0.25);
+}
+
+.name-input::placeholder {
+  color: var(--color-text-dim);
+  font-size: 1rem;
+}
+
+.begin-button {
+  background-color: var(--color-accent);
+  color: #0b0f1a;
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: var(--font-sans);
+  border: none;
+  padding: 14px 36px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.begin-button:hover:not(:disabled) {
+  background-color: var(--color-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.begin-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: var(--emotion-anxiety);
+  margin-top: var(--space-2);
+  font-size: 0.84rem;
+}

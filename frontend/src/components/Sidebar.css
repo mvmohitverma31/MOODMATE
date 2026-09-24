@@ -1,0 +1,104 @@
+.sidebar {
+  width: 72px;
+  min-width: 72px;
+  max-width: 72px;
+  height: 100vh;
+  background-color: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) 0;
+  border-right: 1px solid var(--color-border);
+  z-index: 20;
+}
+
+.sidebar-brand-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  background: var(--color-accent-subtle);
+  border: 1px solid rgba(45, 212, 191, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-accent);
+  margin-bottom: var(--space-4);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.sidebar-brand-icon:hover {
+  transform: scale(1.05);
+  box-shadow: var(--shadow-glow);
+}
+
+.sidebar-icons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  align-items: center;
+}
+
+.sidebar-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.icon-wrapper {
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  position: relative;
+}
+
+.icon-wrapper:hover {
+  color: var(--color-text-primary);
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.icon-wrapper.active {
+  color: var(--color-accent);
+  background-color: var(--color-accent-subtle);
+  border: 1px solid rgba(45, 212, 191, 0.25);
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: 56px;
+    min-width: unset;
+    max-width: unset;
+    flex-direction: row;
+    padding: 0 var(--space-3);
+    border-right: none;
+    border-top: 1px solid var(--color-border);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+  }
+
+  .sidebar-brand-icon {
+    display: none;
+  }
+
+  .sidebar-icons {
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+    gap: 0;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+}

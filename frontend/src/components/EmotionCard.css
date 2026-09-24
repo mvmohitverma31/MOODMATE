@@ -1,0 +1,59 @@
+.emotion-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.emotion-card:hover {
+  border-color: var(--color-border-hover);
+  transform: translateY(-1px);
+}
+
+.emotion-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.emotion-name-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.emotion-card-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.emotion-card-name {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.emotion-card-val {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+}
+
+.emotion-bar-track {
+  width: 100%;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.emotion-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  transition: width 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
