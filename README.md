@@ -1,90 +1,109 @@
 # MoodMate
 
-> **Hybrid AI + ML Emotional Analytics Platform** built with React, FastAPI, Gemini, and Scikit-learn.
+MoodMate is an emotion-tracking conversation companion built with React, FastAPI, Gemini, and Scikit-learn.
 
-MoodMate is a full-stack, emotion-aware chat application designed as a sophisticated, engineering-grade applied ML system. It seamlessly combines an LLM conversational layer with a survey-aligned machine learning pipeline to infer deep emotional states and track them over time.
-
-## 📸 Screenshots
-
-![Landing Chat Interface](screenshots/landing.png)
-![Live Emotion Dashboard](screenshots/dashbord.png)
-![Emotional Progression](screenshots/emotion_changing.png)
-
-## 🚀 Key Features
-
-- **Conversational Intelligence**: Uses Google's high-speed `gemini-2.5-flash-lite` to provide warm, emotionally intelligent, context-aware responses.
-- **Deep Psychoanalytical Scoring**: Instead of relying purely on text sentiment, the LLM infers 30 structured survey-style scores (`q1-q30`) from the user's conversation.
-- **Machine Learning Inference**: A trained `ExtraTreesRegressor` model takes these 30 features and predicts 16 granular emotional intensities with an overall $R^2$ of `0.81`.
-- **UI Dimensionality Reduction**: While the database securely tracks all 16 rich emotional dimensions for future data science scalability, the frontend elegantly groups them into 5 core, minimalist categories (**Anxiety**, **Sadness**, **Anger**, **Positive**, **Calm**) to prevent user overwhelm.
-- **Live Analytics Dashboard**: Real-time donut charts, trend tracking, and historical monthly summaries rendered beautifully in a dark-themed glassmorphic React interface.
+It combines an LLM conversational layer with a machine learning regression pipeline to estimate granular emotional states from conversational context in real time.
 
 ---
 
-## 🏗️ System Architecture
+## Architecture Overview
 
 ```mermaid
 graph TD
-    A[User Input] -->|React Frontend| B(FastAPI Backend)
-    B -->|Conversation Context| C{Gemini 2.5 Flash Lite}
-    C -->|Natural Reply & Q1-Q30 Scores| B
-    B -->|30 Feature Vector| D[ExtraTrees ML Model]
-    D -->|16 Granular Emotions| E[Emotion Aggregator]
-    E -->|Database Tracking| F[(MySQL Database)]
-    E -->|UI Grouping Logic| G[5 Core UI Categories]
-    G -->|Dashboard Payload| A
+    User([User]) -->|Inputs Message| Frontend[React SPA]
+    Frontend -->|POST /chat| Backend[FastAPI Backend]
+    Backend -->|Context & Survey Prompt| Gemini[Gemini LLM]
+    Gemini -->|Reply & Q1-Q30 Scores| Backend
+    Backend -->|Feature Vector| ML[ExtraTrees Regression Model]
+    ML -->|16 Emotion Dimensions| Calibration[Emotion Normalizer & Rebalancer]
+    Calibration -->|Aggregated Metrics| DB[(MySQL Database)]
+    Calibration -->|Dashboard State| Frontend
+    Frontend -->|Visual Telemetry & Response| User
 ```
+
+1. **User Check-in**: The user shares thoughts or daily reflections through the chat interface.
+2. **LLM Orchestration**: Gemini evaluates the input and conversation history to construct an empathetic response while scoring 30 psychological survey indicators (`q1` through `q30`).
+3. **ML Inference**: An `ExtraTreesRegressor` model evaluates the 30 survey features to predict intensities across 16 emotional dimensions.
+4. **Calibration & Rebalancing**: Raw model outputs are normalized against baseline distributions and rebalanced against conversational hints.
+5. **Telemetry & Persistence**: Chat turns and emotional history are persisted in MySQL, and live telemetry is sent back to the React UI for real-time visualization.
 
 ---
 
-## 📂 Repository Structure
-
-The project has been architected for strict separation of concerns, isolating the frontend, the API backend, and the ML data pipelines.
+## Repository Structure
 
 ```text
 MOODMATE/
-│
-├── frontend/               # React SPA (UI, Charts, API Fetching)
-│   ├── public/
+├── frontend/                  # React single-page application
+│   ├── public/                # Static assets, HTML template, manifest
 │   ├── src/
-│   ├── package.json
-│   └── tailwind.config.js
+│   │   ├── components/        # Modular UI components
+│   │   │   ├── ChatPanel.jsx
+│   │   │   ├── DashboardPanel.jsx
+│   │   │   ├── EmotionCard.jsx
+│   │   │   ├── MessageBubble.jsx
+│   │   │   ├── TopEmotionsPanel.jsx
+│   │   │   ├── Sidebar.js
+│   │   │   ├── Insights.js
+│   │   │   ├── Journey.js
+│   │   │   └── Onboarding.js
+│   │   ├── hooks/
+│   │   │   └── useDashboard.js # Interpolation & telemetry state hook
+│   │   ├── App.js
+│   │   ├── App.css
+│   │   ├── index.js
+│   │   └── index.css          # Design system tokens & base typography
+│   └── package.json
 │
-├── backend/                # FastAPI Application & ML Integration
-│   ├── main.py             # API endpoints, DB logic, LLM Orchestration
-│   ├── requirements.txt
-│   ├── model/              # Serialized ML artifacts & pipelines
-│   │   ├── emotion_model_bundle.joblib
-│   │   ├── emotion_model_metrics.json
-│   │   └── train_model.py
-│   └── services/           # Business logic & emotion calibration
-│       └── emotion_services.py
+├── backend/                   # FastAPI REST API & ML services
+│   ├── main.py                # App configuration, middleware & router inclusion
+│   ├── database.py            # MySQL database connection & migrations
+│   ├── models.py              # Pydantic schemas
+│   ├── prompts.py             # System prompts, survey maps & schema definitions
+│   ├── requirements.txt       # Pinned backend dependencies
+│   ├── routers/
+│   │   ├── auth.py            # User authentication & onboarding
+│   │   ├── chat.py            # Chat interaction & emotion processing endpoint
+│   │   ├── dashboard.py       # Historical insights & daily calendar endpoints
+│   │   └── diagnostics.py     # Model diagnostics & health metrics
+│   ├── services/
+│   │   ├── chat_service.py    # LLM queries, fallback logic & dashboard aggregation
+│   │   └── emotion_services.py# ML bundle loader & model inference
+│   └── model/                 # Serialized ML artifacts & training script
+│       ├── emotion_model_bundle.joblib
+│       ├── emotion_model_metrics.json
+│       └── train_model.py
 │
-├── scripts/                # Data Science & Cleanup Scripts
-│   ├── accuracy.py
-│   ├── cleandata.py
-│   ├── plots.py
-│   └── random_generation.py
-│
-├── .env                    # Environment secrets (Not committed)
+├── scripts/                   # Data processing and evaluation scripts
+├── .env.example               # Example environment configuration
 ├── .gitignore
 └── README.md
 ```
 
 ---
 
-## 🛠️ Quickstart
+## Setup & Local Development
 
-### 1. Database Setup
-Ensure you have a local MySQL instance running. Create a database named `emotion_app` (or configure a different name in your `.env`). The tables will be auto-generated by the backend on startup.
+### Prerequisites
+- Python 3.10+
+- Node.js 18+ and npm
+- MySQL Server (optional for local guest testing; required for full historical persistence)
 
-### 2. Environment Variables
-Create a `.env` file in the root of the repository. Do not hardcode secrets.
+### 1. Environment Configuration
+
+Copy `.env.example` to `.env` in the project root:
+
+```bash
+cp .env.example .env
+```
+
+Set your configuration values:
 
 ```env
-GEMINI_API_KEY="your_primary_gemini_key"
+GEMINI_API_KEY="your_gemini_api_key"
 GEMINI_API_KEY_BACKUP="your_backup_gemini_key"
-GEMINI_MODEL="gemini-2.5-flash-lite"
-GEMINI_FALLBACK_MODEL="gemini-2.0-flash"
+GEMINI_MODEL="gemini-2.5-flash"
+GEMINI_FALLBACK_MODEL="gemini-2.5-flash-lite"
+GEMINI_FALLBACK_MODEL_2="gemini-2.0-flash"
 
 MYSQL_HOST="localhost"
 MYSQL_USER="root"
@@ -92,62 +111,73 @@ MYSQL_PASSWORD="your_mysql_password"
 MYSQL_DATABASE="emotion_app"
 ```
 
-### 3. Backend (FastAPI)
+### 2. Backend Setup
+
 ```bash
 cd backend
 pip install -r requirements.txt
-uvicorn main:app --reload
+uvicorn main:app --reload --port 8000
 ```
-*The API will be available at `http://localhost:8000`.*
 
-### 4. Frontend (React)
-Open a new terminal window:
+The API will run at `http://localhost:8000`. Test the health endpoint at:
+`http://localhost:8000/health`
+
+### 3. Frontend Setup
+
+In a separate terminal:
+
 ```bash
 cd frontend
 npm install
 npm start
 ```
-*The UI will launch at `http://localhost:3000`.*
+
+The application will open at `http://localhost:3000`.
 
 ---
 
-## 🧠 Machine Learning Pipeline
+## Machine Learning Pipeline
 
-### Data Flow
-1. **The Ground Truth:** The model was trained on a proprietary dataset (`Responses.csv`) linking survey questions to self-reported emotion levels.
-2. **Target Engineering:** The targets were reverse-scored and normalized.
-3. **Training Strategy:** An `ExtraTreesRegressor` was selected due to its robustness against overfitting on multi-output regression tasks. 
+- **Target Dimensions (16)**: `stress`, `anxiety`, `sadness`, `anger`, `loneliness`, `overwhelm`, `boredom`, `calm`, `confidence`, `hope`, `fear`, `guilt`, `shame`, `frustration`, `excitement`, `gratitude`.
+- **Feature Vector (30)**: Survey questions `q1` through `q30` inferred by the LLM on a 1.0 to 5.0 scale.
+- **Model Type**: Multi-output `ExtraTreesRegressor` bundled with metadata in `backend/model/emotion_model_bundle.joblib`.
 
 ### Retraining the Model
-If you gather new data and wish to retrain the ML model:
+
+To retrain the ML model on updated response data:
 
 ```bash
 cd backend/model
 python train_model.py
 ```
-This regenerates `emotion_model_bundle.joblib` and updates the validation metrics inside `emotion_model_metrics.json`.
 
-### Diagnostics
-You can hit the diagnostic endpoint to retrieve system health and model validation stats:
-`GET http://127.0.0.1:8000/diagnostics/model`
+### Model Diagnostics
+
+To inspect the loaded model metadata and validation metrics:
+
+```bash
+curl http://localhost:8000/diagnostics/model
+```
 
 ---
 
-## 🎨 UI Emotion Grouping Strategy
+## API Endpoints
 
-To maintain a premium, uncluttered user experience, the frontend collapses the 16 backend metrics into 5 distinct dimensions by tracking the maximum spike within each sub-category:
-
-| UI Category | Internal Model Triggers | Dashboard Color |
+| Method | Endpoint | Description |
 | :--- | :--- | :--- |
-| **Anxiety** | stress, anxiety, fear, overwhelm | Amber (`#f59e0b`) |
-| **Sadness** | sadness, loneliness, guilt, shame | Blue (`#60a5fa`) |
-| **Anger** | anger, frustration | Red (`#ef4444`) |
-| **Positive** | excitement, gratitude, hope, confidence | Green (`#22c55e`) |
-| **Calm** | calm, boredom | Teal (`#14b8a6`) |
+| `POST` | `/chat` | Processes conversation turn, runs ML inference, returns reply + telemetry |
+| `POST` | `/login` | Authenticates or registers a user name |
+| `GET` | `/insights/{user_id}` | Aggregated monthly emotion averages and trend data |
+| `GET` | `/journey/{user_id}` | Calendar map of daily dominant emotions |
+| `GET` | `/journey/{user_id}/{date}` | Transcript and emotion metrics for a specific date |
+| `GET` | `/diagnostics/model` | ML model validation metrics and calibration metadata |
+| `GET` | `/health` | Service health status |
 
 ---
 
-## 🛡️ Fallback Mechanisms & Reliability
-- **Multi-Key LLM Redundancy**: Falls back to a secondary API key or secondary Gemini model if rate limits or 503 errors occur.
-- **Robust JSON Parsing**: Uses an aggressive custom JSON extractor to salvage malformed markdown blocks from LLM responses, ensuring strict backend un-marshalling.
-- **Graceful UI Degradation**: If the AI entirely times out, a fallback message is displayed, but the historical dashboard retains its state seamlessly.
+## Design System
+
+The frontend uses standard Vanilla CSS with custom property tokens defined in `frontend/src/index.css`:
+- **Typography**: `Manrope` for UI copy; `JetBrains Mono` for telemetry values and numbers.
+- **Spacing Scale**: 4px, 8px, 16px, 24px, 32px, 48px, 64px.
+- **Color Tokens**: Semantic role-based tokens (`--color-bg`, `--color-surface`, `--color-accent`, etc.) and mapped emotion category colors.
