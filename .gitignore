@@ -19,6 +19,7 @@ build-verify/
 !.env.example
 __pycache__/
 *.py[cod]
+*.vsix
 .env.local
 .env.development.local
 .env.test.local
