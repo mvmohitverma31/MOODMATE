@@ -2,7 +2,7 @@
   flex: 1;
   padding: var(--space-6) 6%;
   background-color: var(--color-bg);
-  color: var(--color-text-primary);
+  color: var(--color-text-on-bg);
   overflow-y: auto;
   display: flex;
   flex-direction: column;
@@ -15,12 +15,12 @@
 
 .insights-header .display-xl {
   margin-bottom: var(--space-2);
-  color: var(--color-text-primary);
+  color: var(--color-text-on-bg);
 }
 
 .insights-summary {
   line-height: 1.55;
-  color: var(--color-text-secondary);
+  color: var(--color-text-on-bg-muted);
 }
 
 .insights-dashboard {

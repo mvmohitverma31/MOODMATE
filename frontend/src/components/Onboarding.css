@@ -39,7 +39,7 @@
 }
 
 .brand-mark-text {
-  color: var(--color-text-primary);
+  color: var(--color-text-on-bg);
 }
 
 .brand-mark-accent {
@@ -51,12 +51,12 @@
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.3;
-  color: var(--color-text-primary);
+  color: var(--color-text-on-bg);
   margin-bottom: var(--space-3);
 }
 
 .onboarding-subtitle {
-  color: var(--color-text-secondary);
+  color: var(--color-text-on-bg-muted);
   font-size: 0.98rem;
   line-height: 1.6;
   margin-bottom: var(--space-5);
