@@ -22,9 +22,6 @@ const DashboardPanel = ({ dashboard }) => {
     insight: 'Emotional indicators calibrate with conversation.',
   };
   const dominantEmotion = trend.dominant_emotion !== 'none' ? trend.dominant_emotion : null;
-  const dominantColor = dominantEmotion
-    ? EMOTION_COLOR_LOOKUP[dominantEmotion] || dashboard?.emotion_colors?.[dominantEmotion] || 'var(--color-accent)'
-    : 'var(--color-accent)';
 
   const renderTrendIcon = () => {
     if (trend.direction === 'up') return <ArrowUpRight size={14} />;
@@ -52,10 +49,7 @@ const DashboardPanel = ({ dashboard }) => {
       {hasData ? (
         <>
           {/* Dominant Emotion Highlight Card */}
-          <div
-            className="dominant-card"
-            style={{ '--dominant-accent-color': dominantColor }}
-          >
+          <div className="dominant-card">
             <span className="dominant-card-label">Dominant Tone</span>
             <div className="dominant-card-main">
               <span className="dominant-emotion-name">

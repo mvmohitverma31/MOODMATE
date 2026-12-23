@@ -1,7 +1,7 @@
 from fastapi import APIRouter
 import mysql.connector
 
-from database import store_chat_event
+from database import fetch_recent_messages, store_chat_event
 from models import Message
 from prompts import (
     DEFAULT_ANALYSIS,
@@ -26,6 +26,22 @@ from services.emotion_services import (
 )
 
 router = APIRouter(prefix="", tags=["chat"])
+
+
+@router.get("/chat/{user_id}")
+def get_chat_history(user_id: int, limit: int = 50):
+    try:
+        messages = fetch_recent_messages(user_id, limit=max(1, min(limit, 200)))
+        return {
+            "status": "success",
+            "messages": [
+                {"sender": item["sender"], "text": item["message_text"]}
+                for item in messages
+            ],
+        }
+    except Exception as exc:
+        print(f"CHAT HISTORY ERROR: {exc}")
+        return {"status": "error", "messages": [], "error": str(exc)}
 
 
 @router.post("/chat")

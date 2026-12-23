@@ -156,7 +156,7 @@ const Journey = ({ userId }) => {
             <div className="daily-log animate-entry">
               <div className="daily-log-header">
                 <h2 className="heading-lg">Conversation Log</h2>
-                <span className="body-sm text-muted-slate">{new Date(selectedDate).toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</span>
+                <span className="body-sm text-muted-slate">{new Date(selectedDate + 'T00:00:00').toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</span>
                 
                 {dayDetails.emotions && dayDetails.emotions.dominant_emotion && (
                   <div className="daily-dominant-emotion" style={{ backgroundColor: `${emotionColors[dayDetails.emotions.dominant_emotion]}33`, borderColor: emotionColors[dayDetails.emotions.dominant_emotion] }}>
@@ -176,7 +176,7 @@ const Journey = ({ userId }) => {
             </div>
           ) : (
              <div className="empty-state">
-              <p className="body-lg text-muted-slate">No conversations recorded on {new Date(selectedDate).toLocaleDateString()}.</p>
+              <p className="body-lg text-muted-slate">No conversations recorded on {new Date(selectedDate + 'T00:00:00').toLocaleDateString()}.</p>
             </div>
           )}
         </div>

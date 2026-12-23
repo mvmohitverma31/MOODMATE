@@ -41,18 +41,11 @@
   min-width: 200px;
   background-color: var(--color-surface);
   padding: var(--space-4);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-md);
   border: 1px solid var(--color-border);
-  border-left: 3px solid var(--color-accent);
   display: flex;
   flex-direction: column;
   gap: var(--space-1);
-  transition: transform var(--transition-fast), border-color var(--transition-fast);
-}
-
-.stat-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--color-border-hover);
 }
 
 .stat-label {
@@ -66,7 +59,7 @@
 .stat-value {
   color: var(--color-text-primary);
   text-transform: capitalize;
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   font-weight: 700;
 }
 
@@ -79,10 +72,16 @@
 .chart-card {
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-xl);
+  border-radius: var(--radius-md);
   padding: var(--space-4);
   display: flex;
   flex-direction: column;
+}
+
+/* glass-panel is intentionally not defined — removes glassmorphism */
+.glass-panel {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
 }
 
 .chart-title {
@@ -105,15 +104,16 @@
 }
 
 .loading-orb {
-  width: 44px;
-  height: 44px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
-  border: 2px dashed var(--color-accent);
+  border: 2px solid var(--color-border);
+  border-top-color: var(--color-accent);
   margin: 0 auto var(--space-3);
-  animation: rotate 8s linear infinite;
+  animation: spinnerRotate 0.8s linear infinite;
 }
 
-@keyframes rotate {
+@keyframes spinnerRotate {
   100% { transform: rotate(360deg); }
 }
 
@@ -122,17 +122,18 @@
   padding: var(--space-6);
   text-align: center;
   border: 1px dashed var(--color-border);
-  border-radius: var(--radius-xl);
+  border-radius: var(--radius-md);
   background-color: var(--color-surface-card);
 }
 
 .empty-meter-orb {
-  width: 56px;
-  height: 56px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
-  border: 2px dashed var(--color-accent);
+  border: 2px solid var(--color-border);
+  border-top-color: var(--color-accent);
   margin: 0 auto var(--space-3);
-  animation: rotate 12s linear infinite;
+  animation: spinnerRotate 1.2s linear infinite;
 }
 
 @media (max-width: 1024px) {

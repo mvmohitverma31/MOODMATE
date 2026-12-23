@@ -1,196 +1,64 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap');
 
 :root {
-  /* Layout Spacing Scale */
+  --color-bg: #c9d8ce;
+  --color-bg-subtle: #b9cbbf;
+  --color-surface: #252323;
+  --color-surface-alt: #343131;
+  --color-surface-card: #3b3838;
+  --color-surface-hover: #454141;
+  --color-surface-input: #2d2a2a;
+  --color-border: rgba(255, 249, 238, 0.14);
+  --color-border-subtle: rgba(255, 249, 238, 0.08);
+  --color-border-hover: rgba(255, 249, 238, 0.3);
+  --color-text-primary: #fff9ee;
+  --color-text-secondary: #e1ded4;
+  --color-text-muted: #aaa69e;
+  --color-text-dim: #88847d;
+  --color-accent: #9fe3d4;
+  --color-accent-hover: #c1f2e7;
+  --color-accent-subtle: rgba(159, 227, 212, 0.15);
+  --emotion-anxiety: #f6c85f;
+  --emotion-sadness: #8bc9e8;
+  --emotion-anger: #ff7a68;
+  --emotion-positive: #9fe3d4;
+  --emotion-calm: #8f8aff;
+  --emotion-disengaged: #a9aaa5;
+  --font-sans: 'Manrope', sans-serif;
+  --font-display: 'Oswald', sans-serif;
+  --font-mono: 'DM Mono', monospace;
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 16px;
   --space-4: 24px;
   --space-5: 32px;
-  --space-6: 48px;
-  --space-7: 64px;
-
-  /* Border Radius Scale */
-  --radius-xs: 4px;
-  --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
-  --radius-xl: 28px;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
   --radius-pill: 999px;
-
-  /* Role-Based Semantic Color System */
-  --color-bg: #0b0f1a;
-  --color-bg-subtle: #0f1523;
-  --color-surface: #141a29;
-  --color-surface-alt: #1b2333;
-  --color-surface-card: #161e30;
-  --color-surface-hover: #212c40;
-  --color-surface-input: #121724;
-
-  --color-border: rgba(255, 255, 255, 0.08);
-  --color-border-subtle: rgba(255, 255, 255, 0.05);
-  --color-border-hover: rgba(255, 255, 255, 0.18);
-  --color-border-focus: #2dd4bf;
-
-  --color-text-primary: #f1f5f9;
-  --color-text-secondary: #cbd5e1;
-  --color-text-muted: #94a3b8;
-  --color-text-dim: #64748b;
-
-  --color-accent: #2dd4bf;
-  --color-accent-hover: #14b8a6;
-  --color-accent-subtle: rgba(45, 212, 191, 0.12);
-  --color-accent-glow: rgba(45, 212, 191, 0.25);
-
-  /* Emotion Semantic Tokens */
-  --emotion-anxiety: #f59e0b;
-  --emotion-sadness: #60a5fa;
-  --emotion-anger: #ef4444;
-  --emotion-positive: #22c55e;
-  --emotion-calm: #14b8a6;
-  --emotion-disengaged: #94a3b8;
-
-  /* Typography Tokens */
-  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
-
-  /* Shadows & Elevation */
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
-  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.55);
-  --shadow-glow: 0 0 20px rgba(45, 212, 191, 0.15);
-
-  /* Transitions */
-  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-base: 250ms cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-smooth: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-md: 0 12px 30px rgba(31, 35, 31, 0.16);
+  --transition-fast: 140ms ease;
+  --transition-base: 220ms ease;
+  --transition-smooth: 360ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Global Reset */
-*, *::before, *::after {
-  box-sizing: border-box;
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root { width: 100%; height: 100%; }
+
+body {
   margin: 0;
-  padding: 0;
-}
-
-html, body {
-  width: 100%;
-  height: 100%;
-  background-color: var(--color-bg);
+  background: var(--color-bg);
   color: var(--color-text-primary);
   font-family: var(--font-sans);
-  font-size: 15px;
-  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  overflow: hidden;
 }
 
-#root {
-  width: 100%;
-  height: 100%;
-}
-
-/* Custom Scrollbars */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.12);
-  border-radius: var(--radius-pill);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.22);
-}
-
-/* Typography Utility Classes */
-.display-xl {
-  font-size: 2.25rem;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.2;
-}
-
-.heading-lg {
-  font-size: 1.5rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.3;
-}
-
-.heading-md {
-  font-size: 1.15rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  line-height: 1.4;
-}
-
-.heading-sm {
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: 0;
-  line-height: 1.4;
-}
-
-.body-lg {
-  font-size: 1rem;
-  font-weight: 400;
-  line-height: 1.6;
-}
-
-.body-md {
-  font-size: 0.9rem;
-  font-weight: 400;
-  line-height: 1.55;
-}
-
-.body-sm {
-  font-size: 0.8rem;
-  font-weight: 400;
-  line-height: 1.5;
-  color: var(--color-text-muted);
-}
-
-.mono-data {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.02em;
-}
-
-/* Common Animations */
-.animate-entry {
-  animation: fadeSlideUp var(--transition-smooth) forwards;
-}
-
-@keyframes fadeSlideUp {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.animate-pulse-slow {
-  animation: pulseGlow 2.4s infinite ease-in-out;
-}
-
-@keyframes pulseGlow {
-  0%, 100% {
-    opacity: 0.4;
-    transform: scale(0.96);
-  }
-  50% {
-    opacity: 1;
-    transform: scale(1.02);
-  }
-}
+button, textarea { font: inherit; }
+button { cursor: pointer; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: rgba(255, 249, 238, 0.18); border-radius: var(--radius-pill); }
+.animate-entry { animation: fadeIn var(--transition-smooth) forwards; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+.mono-data { font-family: var(--font-mono); }

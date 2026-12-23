@@ -3,6 +3,13 @@
   width: 100vw;
   height: 100vh;
   overflow: hidden;
-  background-color: var(--color-bg);
+  background:
+    radial-gradient(circle at 8% 8%, rgba(255, 249, 238, 0.38), transparent 22%),
+    radial-gradient(circle at 92% 92%, rgba(143, 138, 255, 0.14), transparent 24%),
+    var(--color-bg);
   color: var(--color-text-primary);
+}
+
+@media (max-width: 768px) {
+  .app-container { padding-bottom: 56px; }
 }

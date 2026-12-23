@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Sparkles } from 'lucide-react';
+import { Heart } from 'lucide-react';
 import './Onboarding.css';
 
 const Onboarding = ({ onLogin }) => {
@@ -46,7 +46,7 @@ const Onboarding = ({ onLogin }) => {
       <div className="onboarding-content animate-entry">
         <div className="brand-mark">
           <div className="brand-mark-orb">
-            <Sparkles size={18} />
+            <Heart size={16} strokeWidth={2} />
           </div>
           <div>
             <span className="brand-mark-text">Mood</span>
