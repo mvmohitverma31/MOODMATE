@@ -1,4 +1,5 @@
 from contextlib import asynccontextmanager
+from threading import Thread
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -13,11 +14,15 @@ load_local_env()
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    Thread(target=_initialize_database, daemon=True).start()
+    yield
+
+
+def _initialize_database() -> None:
     try:
         ensure_database()
     except Exception as exc:
         print(f"Database initialization warning: {exc}")
-    yield
 
 
 app = FastAPI(

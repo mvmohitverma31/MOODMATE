@@ -1,88 +1,33 @@
 .message-wrapper {
   display: flex;
   flex-direction: column;
-  margin-bottom: var(--space-3);
-  max-width: 82%;
-  position: relative;
+  max-width: 76%;
+  margin-bottom: 14px;
 }
 
-.message-wrapper.user {
-  align-self: flex-end;
-  align-items: flex-end;
-}
-
-.message-wrapper.ai {
-  align-self: flex-start;
-  align-items: flex-start;
-}
+.message-wrapper.user { align-self: flex-end; align-items: flex-end; }
+.message-wrapper.ai { align-self: flex-start; align-items: flex-start; }
 
 .message-bubble {
-  padding: 14px 18px;
-  border-radius: var(--radius-lg);
-  font-size: 0.96rem;
-  line-height: 1.6;
+  padding: 12px 16px;
+  border-radius: 18px;
+  color: var(--color-text-primary);
+  font-size: 0.94rem;
+  line-height: 1.55;
   word-break: break-word;
-  box-shadow: var(--shadow-sm);
-  transition: transform var(--transition-fast);
 }
 
 .message-wrapper.user .message-bubble {
-  background: linear-gradient(135deg, #1e293b 0%, #25334d 100%);
-  color: var(--color-text-primary);
-  border-bottom-right-radius: var(--radius-xs);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  color: #252323;
+  background: var(--emotion-sadness);
+  border-bottom-right-radius: 5px;
 }
 
 .message-wrapper.ai .message-bubble {
-  background: var(--color-surface-card);
-  color: var(--color-text-primary);
-  border-bottom-left-radius: var(--radius-xs);
-  border: 1px solid var(--color-border);
+  background: #3b3838;
+  border-bottom-left-radius: 5px;
 }
 
-.message-meta {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  margin-top: var(--space-1);
-}
-
-.emotion-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 3px 10px;
-  border-radius: var(--radius-pill);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid var(--color-border);
-  font-size: 0.76rem;
-  color: var(--color-text-secondary);
-}
-
-.emotion-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-
-.message-timestamp {
-  font-size: 0.72rem;
-  color: var(--color-text-dim);
-  margin-top: 2px;
-}
-
-/* Typing indicator */
-.typing-indicator {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 14px 20px;
-}
-
-.typing-orb {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background-color: var(--color-accent);
-}
+.message-meta { margin-top: 5px; }
+.emotion-chip { display: inline-flex; align-items: center; gap: 6px; color: var(--color-text-muted); font-size: 0.7rem; }
+.emotion-dot { width: 7px; height: 7px; border-radius: 50%; }

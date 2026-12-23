@@ -1,13 +1,13 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
-import { MessageSquare, Activity, Calendar, Sparkles } from 'lucide-react';
+import { MessageSquare, Activity, Calendar, Heart } from 'lucide-react';
 import './Sidebar.css';
 
 const Sidebar = () => {
   return (
     <nav className="sidebar" aria-label="Main Navigation">
       <NavLink to="/chat" className="sidebar-brand-icon" title="MoodMate Home">
-        <Sparkles size={22} />
+        <Heart size={20} strokeWidth={2} />
       </NavLink>
 
       <div className="sidebar-icons">
@@ -15,22 +15,25 @@ const Sidebar = () => {
           to="/chat"
           className={({ isActive }) => `icon-wrapper ${isActive ? 'active' : ''}`}
           title="Conversation"
+          aria-label="Conversation"
         >
-          <MessageSquare size={22} />
+          <MessageSquare size={20} />
         </NavLink>
         <NavLink
           to="/insights"
           className={({ isActive }) => `icon-wrapper ${isActive ? 'active' : ''}`}
           title="Emotional Patterns & Insights"
+          aria-label="Emotional Patterns and Insights"
         >
-          <Activity size={22} />
+          <Activity size={20} />
         </NavLink>
         <NavLink
           to="/journey"
           className={({ isActive }) => `icon-wrapper ${isActive ? 'active' : ''}`}
           title="Daily Emotion Calendar"
+          aria-label="Daily Emotion Calendar"
         >
-          <Calendar size={22} />
+          <Calendar size={20} />
         </NavLink>
       </div>
 

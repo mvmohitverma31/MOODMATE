@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Sidebar from './Sidebar';
 import ChatPanel from './ChatPanel';
 import DashboardPanel from './DashboardPanel';
@@ -54,14 +54,45 @@ const ChatView = ({ userId, userName }) => {
     ? `Hi ${userName}. I'm MoodMate. Tell me what's on your mind today, and we can unpack it together.`
     : "Hi there. I'm MoodMate. Tell me what's on your mind today, and we can unpack it together.";
 
-  const [messages, setMessages] = useState([
-    {
-      sender: 'bot',
-      text: initialGreeting,
-    },
-  ]);
+  const messageStorageKey = `moodmate_messages_${userId || 1}`;
+  const [messages, setMessages] = useState(() => {
+    try {
+      const saved = localStorage.getItem(messageStorageKey);
+      const parsed = saved ? JSON.parse(saved) : null;
+      if (Array.isArray(parsed) && parsed.length) return parsed;
+    } catch (err) {
+      console.error('Failed to restore chat history:', err);
+    }
+
+    return [{ sender: 'bot', text: initialGreeting }];
+  });
   const [isSending, setIsSending] = useState(false);
+  const [showMoodRead, setShowMoodRead] = useState(false);
   const { dashboard, updateDashboard } = useDashboard();
+
+  useEffect(() => {
+    let active = true;
+
+    fetch(`http://127.0.0.1:8000/chat/${userId || 1}?limit=50`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!active || !Array.isArray(data?.messages) || !data.messages.length) return;
+        setMessages(data.messages);
+      })
+      .catch((err) => console.warn('Chat history restore skipped:', err));
+
+    return () => {
+      active = false;
+    };
+  }, [userId]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(messageStorageKey, JSON.stringify(messages));
+    } catch (err) {
+      console.error('Failed to persist chat history:', err);
+    }
+  }, [messageStorageKey, messages]);
 
   const sendMessage = async (userMessage) => {
     if (!userMessage || !userMessage.trim() || isSending) return;
@@ -69,6 +100,7 @@ const ChatView = ({ userId, userName }) => {
     const history = buildHistory(messages);
 
     setMessages((prev) => [...prev, { sender: 'user', text: userMessage.trim() }]);
+    setShowMoodRead(false);
     setIsSending(true);
 
     try {
@@ -123,8 +155,11 @@ const ChatView = ({ userId, userName }) => {
         isSending={isSending}
         onSendMessage={sendMessage}
         userName={userName}
+        showMascot={messages.length === 1}
+        showMoodRead={showMoodRead}
+        onToggleMoodRead={() => setShowMoodRead((visible) => !visible)}
       />
-      <DashboardPanel dashboard={dashboard} />
+      {showMoodRead ? <DashboardPanel dashboard={dashboard} /> : null}
     </div>
   );
 };

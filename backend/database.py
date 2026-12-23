@@ -40,6 +40,7 @@ def get_server_connection(with_database: bool = False):
         "host": DB_HOST,
         "user": DB_USER,
         "password": DB_PASSWORD,
+        "connection_timeout": 5,
     }
     if with_database:
         config["database"] = DB_DATABASE
@@ -90,6 +91,18 @@ def ensure_database() -> None:
         )
         """
     )
+
+    # Keep older local databases compatible with the current persistence model.
+    for table, column, definition in (
+        ("messages", "source", "VARCHAR(120) NULL"),
+        ("messages", "created_at", "TIMESTAMP DEFAULT CURRENT_TIMESTAMP"),
+        ("emotion_history", "source", "VARCHAR(120) NULL"),
+        ("emotion_history", "created_at", "TIMESTAMP DEFAULT CURRENT_TIMESTAMP"),
+    ):
+        cursor.execute(f"SHOW COLUMNS FROM `{table}` LIKE %s", (column,))
+        if cursor.fetchone() is None:
+            cursor.execute(f"ALTER TABLE `{table}` ADD COLUMN `{column}` {definition}")
+
     conn.commit()
     cursor.close()
     conn.close()
@@ -163,7 +176,7 @@ def fetch_recent_messages(user_id: int, limit: int = 8) -> list[dict[str, Any]]:
         SELECT sender, message_text
         FROM messages
         WHERE user_id = %s
-        ORDER BY created_at DESC, id DESC
+        ORDER BY created_at DESC, message_id DESC
         LIMIT %s
         """,
         (user_id, limit),

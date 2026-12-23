@@ -32,7 +32,8 @@ def get_insights(user_id: int):
             chart_data.append(item)
 
         summary = build_monthly_summary(monthly_rows, keys=ui_keys)
-        overall_averages = average_emotions(monthly_rows, ui_keys)
+        grouped_rows = [{**row, **group_emotions(row)} for row in monthly_rows]
+        overall_averages = average_emotions(grouped_rows, ui_keys)
         top_emotions = [
             {
                 "name": k,
